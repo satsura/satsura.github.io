@@ -433,6 +433,113 @@ dialog:has(.foxClasses){width:min(660px,94vw)}
  [data-play="wave"].greeted .pose-wave{opacity:1}
  [data-play="wave"].greeted .pose-read{opacity:0}
 }
+
+.introView{background:#fff;color:#152f53}
+.introView header{border:0}
+.introView .shell{width:min(1176px,92%)}
+.introView .nav{height:88px;justify-content:space-between}
+.startLinks{display:flex;gap:clamp(18px,3.2vw,52px);font-size:1rem;color:#415c7b}
+.startLinks button:hover,.textGo:hover{color:#145de0}
+.startLogin,.textGo,.startBtns a,.introSubject{display:inline-flex;align-items:center;font-weight:780;gap:8px}
+.startLogin{background:#e8f2ff;color:#185dce;padding:11px 20px;border-radius:14px;font-size:1.04rem}
+.startLogin:hover{background:#daebff}
+.startLogin .ico,.textGo .ico{width:1.12em;height:1.12em}
+.welcomeHero{position:relative;isolation:isolate;background:#caf2ff;border-radius:35px;overflow:hidden;display:flex;align-items:center;min-height:clamp(385px,38.5vw,492px)}
+.welcomeHero .hill{width:100%;width:max(100cqw,294cqh);left:72%;top:100%;transform:translate(-72%,-100%);mask:none;-webkit-mask:none}
+.welcomeHero .foxOnHill{bottom:8%;left:74%}
+.welcomeHero .scenery{background:#caf2ff}
+.welcomeCopy{position:relative;z-index:1;padding:36px 0 49px 5.2%;width:53%;pointer-events:none}
+.welcomeCopy .startBtns>*{pointer-events:auto}
+.byline{display:flex;align-items:center;gap:9px;font-weight:780;color:#245670;font-size:1rem;margin-bottom:16px}
+.byline .ico{color:#127796;width:1.35em}
+.welcome h1{font-size:clamp(3.1rem,5.25vw,4.34rem);line-height:1.035;letter-spacing:-.052em;font-weight:900}
+.welcome h1 span{display:inline-block;position:relative;color:#185bc8}
+.swash{position:absolute;top:96%;left:0;width:100%;height:auto}
+.welcomeCopy p{max-width:438px;margin:28px 0 24px;font-weight:530;font-size:clamp(1rem,1.52vw,1.15rem);line-height:1.5;color:#254d70}
+.startBtns{display:flex;align-items:center;gap:13px}
+.startBtns a{color:#1758b1;background:#fff;border-radius:15px;min-height:52px;padding:12px 19px;text-decoration:none;box-shadow:0 4px 0 #98c4df;margin-bottom:4px}
+.startBtns a:hover{background:#f5fbff}.startBtns a .ico{width:1em;height:1em}
+.welcome h2{font-weight:860;font-size:clamp(1.6rem,2.65vw,2.14rem);letter-spacing:-.036em}
+.introTitle{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.welcome section:not(:first-child){margin:clamp(30px,4vw,52px) 0;scroll-margin:25px}
+.textGo{color:#2164d5}
+.yearRail{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:12px;margin:19px 0 23px}
+.yearButton{height:52px;border-radius:16px;background:#f3f7fe;font-size:1.23rem;border:1px solid #e0e9fa;color:#345177;box-shadow:0 3px #dbe6f8;font-weight:800}
+.yearButton:hover{background:#e3efff}
+.yearButton[aria-pressed=true]{background:#266ce3;color:#fff;border-color:#266ce3;box-shadow:0 3px #114db4}
+.sampleGrid,.stepsIntro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.introSubject{border:1px solid #dce7f6;box-shadow:0 3px 0 #e5edf8;justify-content:flex-start;padding:21px 12px;gap:10px;border-radius:22px;text-align:left;overflow-wrap:anywhere}
+.introSubject .art{width:clamp(55px,6.4vw,78px);height:auto}
+.introSubject b,.introSubject small{display:block}
+.introSubject b{font-weight:780;font-size:1.07rem;line-height:1.24}
+.introSubject small{color:#566f8d;font-size:.94rem;font-weight:530;margin-top:5px}
+.introSubject:hover{border-color:#9abde8;background:#f5faff}
+.stepsIntro{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px}
+.stepsIntro article{background:#edf5ff;border-radius:24px;padding:25px 27px}
+.stepsIntro article:nth-child(2){background:#e6f8f1}.stepsIntro article:nth-child(3){background:#fff4df}
+.stepsIntro .ico{display:block;width:36px;height:36px;color:#286ae2;margin:0 0 15px}
+.stepsIntro article:nth-child(2) .ico{color:#228566}
+.stepsIntro h3{font-weight:800;letter-spacing:-.02em;font-size:1.23rem}
+.stepsIntro p,.startFAQ p{font-weight:510;color:#3b536e;margin-top:8px;line-height:1.55}
+.startFAQ h2{margin-bottom:12px}.startFAQ details{border-bottom:1px solid #dde7f1;padding:19px 0}
+.startFAQ summary{display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;font-size:1.12rem;font-weight:720;list-style:none}
+.startFAQ summary:after{content:"+";color:#2163c4;font-size:1.35em}.startFAQ details[open] summary:after{content:"−"}
+.startFAQ summary::-webkit-details-marker{display:none}
+.startFAQ p{max-width:750px}.startFAQ a{color:#155acb}
+.endIntro{margin:40px 0;display:flex;justify-content:center;align-items:center;background:#e4f5ff;padding:24px;border-radius:22px;gap:22px}
+.endIntro b{font-size:1.4rem}.endIntro .brandMark{width:70px;height:auto}
+.enter .mentor{width:79px}.enter .bubble{font-size:.98rem}.enter .coach{margin:20px 0}
+.fieldLabel{display:block;font-size:.96rem;font-weight:740;margin:16px 0 7px}
+.entryField{padding:12px 14px;display:block;width:100%;border:2px solid #d8e5f7;border-radius:14px;font:inherit;font-weight:610;color:#183759;background:white}
+.entryField:focus{outline:none;border-color:#3277e9}
+.remember{font-size:.96rem;display:flex;align-items:center;gap:9px;margin:14px 0;cursor:pointer}
+.remember input{width:19px;height:19px;accent-color:#2869e9;margin:0}
+.entryChoices,.returning{display:grid;gap:9px;justify-items:stretch;margin-top:16px}
+.enter .primary{margin:0 0 5px}.enter .plain{justify-content:center;font-size:.94rem;padding:8px}
+.enter .miniSkill{justify-content:center;padding:11px}
+.returning .brandMark{width:34px;height:auto}
+.enter #syncMsg:not(:empty){padding:12px;background:#fff5dc;border-radius:10px;font-size:.96rem;margin:12px 0 0}
+.enter .codeNote{font-size:.95rem;color:#506a84;line-height:1.4;margin:10px 0}
+.keyField{font:650 clamp(.84rem,3.5vw,1.06rem) ui-monospace,monospace}
+@media(max-width:970px){
+ .welcomeCopy{padding:32px 0 44px 4.3%;width:55%}
+ .welcomeHero .hill{left:68%;transform:translate(-68%,-100%)}
+ .welcomeHero .foxOnHill{left:73%}
+ .welcomeCopy p{max-width:96%;font-size:1rem}
+ .startBtns{gap:10px}.startBtns a,.startBtns .primary{min-height:46px;font-size:.95rem;padding:11px 14px}
+ .yearRail{gap:8px}.yearButton{height:46px}
+ .sampleGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stepsIntro article{padding:20px}.stepsIntro{gap:12px}
+}
+@media(max-width:800px){
+ .introView .nav{height:72px}.startLinks{display:none}
+ .welcome h1{font-size:clamp(2.3rem,5.8vw,3rem)}
+ .welcomeHero{min-height:339px}.welcomeCopy{width:55%}.welcomeHero .hill{width:146cqw;left:63%;transform:translate(-63%,-100%)}
+ .welcomeHero .foxOnHill{left:73%}.byline{font-size:.9rem;margin-bottom:12px}
+ .startBtns a,.startBtns .primary{font-size:.86rem;padding:11px 10px}
+ .welcomeCopy p{margin:21px 0 18px}.stepsIntro{grid-template-columns:1fr}
+ .stepsIntro article{padding:21px 22px}.stepsIntro .ico{float:left;margin:1px 18px 25px 0;width:30px;height:30px}
+ .stepsIntro p{margin-left:48px}.endIntro{gap:16px}.endIntro b{font-size:1.15rem}
+}
+@media(max-width:650px){
+ .introView .shell{width:92%}.introView .nav{height:66px}.startLogin{padding:9px 14px;font-size:.94rem}
+ .welcomeHero{display:block;min-height:0;background:#c6efff;border-radius:24px}
+ .welcomeHero .scenery{background:linear-gradient(#d7f5ff,#c5efff)}
+ .welcomeHero .hill{width:161cqw;left:65%;transform:translate(-65%,-100%);mask-image:linear-gradient(transparent,#000 26%);-webkit-mask-image:linear-gradient(transparent,#000 26%)}
+ .welcomeHero .foxOnHill{left:70%;bottom:6%}
+ .welcomeCopy{width:100%;padding:23px 6% clamp(36px,12vw,76px)}
+ .byline{font-size:.85rem;margin-bottom:12px}.welcome h1{font-size:clamp(2.15rem,8.8vw,3rem)}
+ .welcomeCopy p{max-width:98%;font-size:.98rem;margin:20px 0 17px;line-height:1.42}
+ .startBtns{flex-direction:column;align-items:flex-start;gap:9px}.startBtns .primary,.startBtns a{width:46%;min-height:44px;justify-content:center;padding:10px 5px;font-size:clamp(.8rem,3.42vw,.98rem);border-radius:13px;gap:6px}
+ .yearRail{grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin:14px 0 20px}
+ .yearButton{height:42px;border-radius:12px;font-size:1.07rem}
+ .welcome h2{font-size:clamp(1.24rem,5.1vw,1.6rem)}.textGo{font-size:.88rem;gap:2px}
+ .sampleGrid{gap:11px}.introSubject{flex-direction:column;justify-content:center;text-align:center;padding:14px 7px;gap:6px;border-radius:17px}
+ .introSubject b{font-size:1rem}.introSubject .art{width:66px}.introSubject small{font-size:.87rem}
+ .endIntro{flex-direction:column;gap:12px}.endIntro .brandMark{width:57px}
+ .startFAQ summary{font-size:1rem}.enter .mentor{width:58px}
+}
+@media(max-width:365px){.startBtns .ico,.textGo .ico{display:none}.welcomeCopy{padding-inline:5%}.welcomeCopy p{font-size:.91rem}.textGo{font-size:.8rem}}
 </style>
 </head>
 <body>
@@ -2056,8 +2163,8 @@ loadGrade(lastGrade());
 const points=db=>Object.entries(db.records).reduce((sum,[key,z])=>sum+(z.best??(z.done?10:0))*(key.endsWith('*')?2:1),0);
 const xp=()=>points(data);
 const recordPage=()=>{data.s=s;if(userSession){remoteData[grade]=data;saveOnline()}else keep(storeKey(),data)};
-async function api(action,body={},key=userSession?.key){
- const r=await fetch('/api/'+action,{method:'POST',headers:{'content-type':'application/json',...(key?{Authorization:'Bearer '+key}:{})},body:JSON.stringify(body),cache:'no-store'});
+async function api(action,body={},key=null){
+ const r=await fetch('/api/'+action,{method:'POST',headers:{'content-type':'application/json',...(key?{Authorization:'Bearer '+key}:userSession?{'X-HV-Session':userSession.binding}:{})},body:JSON.stringify(body),cache:'no-store'});
  if(!r.ok)throw Error(String(r.status));
  return await r.json()
 }
@@ -2071,34 +2178,23 @@ async function saveOnline(){
  if(writing){queued=true;return}writing=true;
  syncStatus('Сохраняю…');
  try{
-  const result=await api('save',{version:serverVersion,grades:remoteData});serverVersion=result.version;syncStatus('Сохранено')
+  const result=await api('save',{version:serverVersion,grade,grades:remoteData});serverVersion=result.version;syncStatus('Сохранено')
  }catch(e){conflict=e.message==='409';syncStatus(conflict?'Другая вкладка изменила прогресс. Открой профиль.':'Не сохранено. Открой профиль.')}
  finally{writing=false;if(queued){queued=false;saveOnline()}}
 }
 function resetProfile(p){
  if(writing)return;
- userSession=null;remoteData={};conflict=false;serverState='';who=p;keep('hv.uid',who);pop.close();hard=false;loadGrade(grade);home()
-}
-async function connect(reg=false,reload=false){
- const key=reload?userSession.key:document.getElementById('secret').value.trim(),status=document.getElementById('syncMsg');
- if(writing||!key)return;
- status.textContent='Подключаю…';
- try{
-  const r=reg?await api('join',{invite:key},null):await api('login',{},key);
-  userSession={name:r.name,key:r.key||key};remoteData=r.grades;serverVersion=r.version;conflict=false;serverState='';hard=false;
-  loadGrade(grade);pop.close();home();
-  if(reg)modal('Сохрани личный код',says('Твой псевдоним <b>'+txt(r.name)+'</b>. С этим кодом можно продолжить на другом устройстве. Видеть его можешь только ты.')+'<p class="passcode">'+txt(r.key)+'</p>'+primary('close','Код сохранён'))
- }catch{status.textContent='Не удалось войти. Проверь код и подключение.'}
+ userSession=null;remoteData={};conflict=false;serverState='';who=p;keep('hv.uid',who);pop.close();hard=false;loadGrade(lastGrade());home()
 }
 function profile(){
  if(guestMode)return modal('Пробное занятие','<p>Ты в гостевом режиме. Твои результаты не записываются в профиль.</p><a class="ext" href="./">К профилям</a>');
- const auth=userSession?'<h3>'+txt(alias())+'</h3><p id="syncMsg">'+txt(serverState)+'</p>'+(conflict?act('refresh','Загрузить версию с сервера и отменить локальные изменения','plain'):act('sync','Сохранить ещё раз','plain'))+act('logout','Выйти','plain'):server?'<p>Введи личный код для входа или приглашение от взрослого для создания нового профиля. Код не сохраняется в браузере.</p><input type="password" id="secret" autocomplete="off" aria-label="Код"><div class="chips">'+primary('signin','Войти')+act('join','Создать по приглашению','plain')+'</div><p id="syncMsg" role="status"></p>':'';
+ const auth=userSession?'<h3>'+txt(alias())+'</h3><p id="syncMsg">'+txt(serverState)+'</p>'+(conflict?act('refresh','Загрузить версию с сервера и отменить локальные изменения','plain'):act('sync','Сохранить ещё раз','plain'))+act('logout','Выйти','plain'):server?'<div class="chips">'+primary('authLogin','Войти')+act('authNew','Создать профиль','miniSkill')+'</div><p>Онлайн-профиль хранит результаты на сервере.</p>':'';
  modal('Профиль ученика',auth+(userSession?'':'<p>На этом устройстве у каждого свой прогресс. Выбери псевдоним без фамилии и школы.</p><div class="chips">'+roster.map((p,i)=>act('person'+i,txt(p.name),'miniSkill'+(p.id===who?' sel':''))).join('')+'</div><div class="joiner"><input id="newName" maxlength="22" placeholder="Псевдоним" aria-label="Псевдоним">'+primary('create','Добавить')+'</div><p id="profileWarn" role="status"></p><a class="ext" href="?demo=1#g4/test/1/10">Попробовать без записи в профиль</a>'))
 }
-function addPerson(){
+function addPerson(fromEntry=false){
  const name=document.getElementById('newName').value.trim();
- if(!name||roster.some(p=>p.name.toLowerCase()===name.toLowerCase())){document.getElementById('profileWarn').textContent='Введи новый псевдоним.';return}
- let p=Date.now().toString(36);roster.push({id:p,name});keep('hv.names',roster);resetProfile(p)
+ if(!name||roster.some(p=>p.name.toLowerCase()===name.toLowerCase())){document.getElementById(fromEntry?'syncMsg':'profileWarn').textContent='Введи новый псевдоним.';return}
+ let p=Date.now().toString(36);roster.push({id:p,name});keep('hv.names',roster);keep('hv.g.'+p,fromEntry?Number(document.getElementById('enrolGrade').value):grade);resetProfile(p)
 }
 async function rating(){
  const board=rows=>'<ol class="board">'+rows.map(p=>'<li>'+txt(p.name)+'<strong>'+p.points+' XP</strong></li>').join('')+'</ol>';
@@ -2106,7 +2202,7 @@ async function rating(){
  if(!userSession)return modal(title,'<p>Ученики на этом устройстве. За каждый верный ответ в завершённой работе начисляется 1 XP, за сложный 2 XP. Учитывается лучший результат каждого варианта сложности.</p>'+board(roster.map(p=>({name:p.name,points:points(p.id===who?data:readLocal(storeKey(grade,p.id),blank()))})).sort((a,b)=>b.points-a.points))+primary('profile','Профили'));
  modal(title,'<div id="ranks">Загружаю…</div>');
  const node=document.getElementById('ranks');
- try{node.innerHTML='<p>Ученики твоей группы. Учитывается лучший результат каждой работы на каждом уровне.</p>'+board((await api('leaders',{grade})).board)}catch{node.textContent='Не удалось загрузить рейтинг.'}
+ try{node.innerHTML='<p>'+(userSession.privateGroup?'Ученики твоей группы.':'Первые 100 мест среди учеников твоего класса.')+' Учитывается лучший результат каждой работы на каждом уровне.</p>'+board((await api('leaders',{grade})).board)}catch{node.textContent='Не удалось загрузить рейтинг.'}
 }
 function rewards(){
  const rows=Object.entries(data.records),wins=rows.filter(([,z])=>z.done),score=xp();
@@ -2118,11 +2214,6 @@ function profileAction(cmd,i){
  case 'profile':profile();break;
  case 'rating':rating();break;
  case 'create':addPerson();break;
- case 'signin':connect();break;
- case 'join':connect(true);break;
- case 'refresh':connect(false,true);break;
- case 'sync':saveOnline();profile();break;
- case 'logout':if(writing)syncStatus('Дождись сохранения');else resetProfile(who);break;
  default:if(cmd.startsWith('person'))resetProfile(roster[i].id);else return false
  }return true
 }
@@ -2219,8 +2310,110 @@ function toggleFox(){
 motionPreference();
 
 
+let signing=false;
+const online=server&&!guestMode;
+function enterSession(r){
+ userSession={name:r.name,binding:r.binding,privateGroup:r.privateGroup};
+ remoteData=r.grades;serverVersion=r.version;conflict=false;serverState='';hard=false;
+ loadGrade(r.grade||4)
+}
+async function boot(){
+ if(online){
+  try{enterSession(await api('resume',{},null))}
+  catch(e){if(e.message!=='401')serverState='Сервер пока недоступен'}
+ }
+ openURL()
+}
+function gradeChoice(){
+ return '<label class="fieldLabel" for="enrolGrade">Твой класс</label><select class="entryField" id="enrolGrade">'+range(11,1).map(g=>'<option value="'+g+'"'+(grade===g?' selected':'')+'>'+g+' класс</option>').join('')+'</select>'
+}
+function access(mode='register'){
+ if(userSession){if(pop.open)pop.close();return home()}
+ if(guestMode)return profile();
+ const fresh=mode!=='login',invite=mode==='join';
+ let info='',fields='',buttons='';
+ if(online){
+  info=fresh?'Хвостик придумает тебе псевдоним и выдаст личный код для входа. Почта и телефон не нужны.':'Вставь личный код, который Хвостик выдал при регистрации.';
+  fields=(fresh?gradeChoice():'')+(!fresh||invite?'<label class="fieldLabel" for="secret">'+(invite?'Приглашение в группу':'Личный код')+'</label><input class="entryField" id="secret" type="password" autocomplete="'+(invite?'off':'current-password')+'" maxlength="100" spellcheck="false" autocapitalize="off" placeholder="'+(invite?'Код от учителя':'Вставь код')+'" required>':'')+
+   '<label class="remember"><input type="checkbox" id="rememberMe">Запомнить меня на 30 дней</label>';
+  buttons=primary(fresh?invite?'join':'registerNow':'signin',fresh?'Создать профиль':'Войти')+act(fresh?'authLogin':'authNew',fresh?'У меня уже есть код':'Создать профиль','plain')+(fresh&&!invite?act('authInvite','Есть приглашение от учителя','plain'):'')
+ }else if(fresh){
+  info='В этой версии прогресс сохраняется только в этом браузере. Выбери псевдоним без фамилии и школы.';
+  fields=gradeChoice()+'<label class="fieldLabel" for="newName">Псевдоним</label><input class="entryField" id="newName" maxlength="22" placeholder="Например, Комета" autocomplete="off">';
+  buttons=primary('addLocal','Создать профиль')+act('authLogin','У меня уже есть профиль','plain')
+ }else{
+  info='Выбери свой профиль на этом устройстве. В этой версии вход доступен только в том браузере, где создан профиль.';
+  fields='<div class="returning">'+roster.map((p,i)=>act('person'+i,fox(Number(readLocal('hv.g.'+p.id,4))||4)+txt(p.name),'miniSkill')).join('')+'</div>';
+  buttons=act('authNew','Создать профиль','plain')
+ }
+ modal(invite?'По приглашению':fresh?'Новый профиль':'Войти','<div class="enter" data-mode="'+mode+'">'+says(info,'welcome')+fields+'<div id="syncMsg" role="status"></div><div class="entryChoices">'+buttons+'</div></div>');
+ if(!fresh&&online)document.getElementById('secret')?.focus()
+}
+async function connect(mode){
+ const signup=mode==='register'||mode==='join',reload=mode==='resume';
+ const status=document.getElementById('syncMsg');
+ if(writing||signing||!online)return;
+ const value=document.getElementById('secret')?.value?.trim()||'';
+ if(!signup&&!reload&&!/^[a-zA-Z0-9_-]{24}$/.test(value)){status.textContent='Вставь личный код целиком. В нём 24 символа.';return}
+ if(mode==='join'&&!value){status.textContent='Введи приглашение от учителя.';return}
+ const payload={remember:!!document.getElementById('rememberMe')?.checked};
+ if(signup)payload.grade=Number(document.getElementById('enrolGrade').value);
+ if(mode==='join')payload.invite=value;
+ signing=true;status.textContent='Подключаю…';
+ pop.querySelectorAll('button').forEach(b=>b.disabled=true);
+ let r;
+ try{
+  r=await api(mode,payload,mode==='login'?value:null);
+  if(reload&&userSession?.binding!==r.binding)throw Error('401')
+ }catch(e){
+  status.textContent=e.message==='429'?'Много попыток. Подожди минуту и попробуй ещё раз.':e.message==='401'?'Проверь личный код и попробуй ещё раз.':e.message==='403'?'Проверь приглашение в группу.':'Нет связи с сервером. Попробуй ещё раз.';
+  return
+ }finally{signing=false;pop.querySelectorAll('button').forEach(b=>b.disabled=false)}
+ enterSession(r);pop.close();home();
+ if(signup)modal('Профиль готов','<div class="enter">'+says('Ты теперь <strong>'+txt(r.name)+'</strong>! Сохрани код для входа с другого устройства.','happy')+'<label class="fieldLabel" for="personalCode">Твой личный код</label><input id="personalCode" class="entryField keyField" readonly value="'+txt(r.key)+'"><p class="codeNote">Показываю его один раз. Храни код как пароль и не делись им с друзьями.</p><div class="entryChoices">'+act('copyCode','Скопировать код','miniSkill')+primary('close','К занятиям')+'</div><div id="syncMsg" role="status"></div></div>')
+}
+async function copyLogin(){
+ const field=document.getElementById('personalCode');if(!field)return;
+ const status=document.getElementById('syncMsg');
+ try{await navigator.clipboard.writeText(field.value);status.textContent='Код скопирован. Сохрани его в надёжном месте.'}
+ catch{field.select();status.textContent='Код выделен. Скопируй его вручную.'}
+}
+async function signOut(){
+ if(writing||signing)return syncStatus('Дождись сохранения');
+ signing=true;
+ try{
+  await api('logout');userSession=null;remoteData={};conflict=false;serverState='';
+  pop.close();hard=false;loadGrade(lastGrade());welcomePage(true)
+ }catch{const m=document.getElementById('syncMsg');if(m)m.textContent='Выйти пока не удалось. Проверь соединение.'}
+ finally{signing=false}
+}
+function accessAction(cmd){
+ switch(cmd){
+  case 'authNew':access();break;
+  case 'authLogin':access('login');break;
+  case 'authInvite':access('join');break;
+  case 'signin':connect('login');break;
+  case 'registerNow':connect('register');break;
+  case 'join':connect('join');break;
+  case 'refresh':connect('resume');break;
+  case 'sync':saveOnline();profile();break;
+  case 'logout':signOut();break;
+  case 'copyCode':copyLogin();break;
+  case 'addLocal':addPerson(true);break;
+  default:return false
+ }
+ return true
+}
+document.addEventListener('keydown',event=>{
+ if(event.key!=='Enter'||event.repeat||!pop.open||!['secret','newName'].includes(event.target.id))return;
+ event.preventDefault();
+ const mode=pop.querySelector('.enter')?.dataset.mode;
+ if(event.target.id==='newName')addPerson(mode==='register');else if(mode)connect(mode)
+});
+
+
 function header(){
- nav.innerHTML=act('home',fox()+'<span>Хвостик</span>','logo','aria-label="Хвостик, к предметам"')+act('choose',grade+' класс ⌄','grade')+'<div class="spacer"></div>'+(userSession?'<small id="status" role="status">'+txt(serverState)+'</small>':'')+act('stats',icon('cup')+'<span>'+xp()+' XP</span>','stats','aria-label="Мои успехи и рейтинг"')+act('profile','<span class="letter">'+txt(Array.from(alias())[0].toUpperCase())+'</span><span>'+txt(alias())+'</span>','identity','aria-label="Профиль ученика"')+act('help',icon('help'),'help','aria-label="Как заниматься"')
+ nav.innerHTML=act(userSession||guestMode?'home':'front',fox()+'<span>Хвостик</span>','logo','aria-label="Хвостик, на главную"')+act('choose',grade+' класс ⌄','grade')+'<div class="spacer"></div>'+(userSession?'<small id="status" role="status">'+txt(serverState)+'</small>':'')+act('stats',icon('cup')+'<span>'+xp()+' XP</span>','stats','aria-label="Мои успехи и рейтинг"')+act('profile','<span class="letter">'+txt(Array.from(alias())[0].toUpperCase())+'</span><span>'+txt(alias())+'</span>','identity','aria-label="Профиль ученика"')+act('help',icon('help'),'help','aria-label="Как заниматься"')
 }
 const illustrations={history:13,geo:23,inf:22,bio:23,chem:0,phy:0,social:13,drawing:25,astro:23,prep:26};
 function gradeStrip(){
@@ -2319,6 +2512,9 @@ function route(view){
  try{window.history.pushState(null,'','#'+key)}catch{}
 }
 function openURL(){
+ if(!window.location?.hash||window.location.hash==='#welcome'){
+  if(!userSession&&!guestMode&&!window.location?.pathname?.includes('4klass-v2'))return welcomePage()
+ }
  const parts=(window.location?.hash||'').slice(1).split('/'),routeGrade=/^g(\d{1,2})(s?)$/.exec(parts[0]);
  if(pop.open)pop.close();
  if(parts[0]==='life')return startLab(parts[1]==='percent'?'percent':'area');
@@ -2332,6 +2528,58 @@ function openURL(){
  home()
 }
 
+const rightArrow=()=>svg('<path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>');
+function sampleHref(){return '?demo=1#g'+grade+'/test/1/'+(grade===4?10:1)}
+function welcomePage(push=false){
+ if(push&&window.history&&window.location.hash!=='#welcome')window.history.pushState(null,'','#welcome');
+ t=-1;hard=false;pick=null;
+ const copy='<div class="welcomeCopy"><div class="byline">'+icon('book')+'Школьный тренажёр · Беларусь</div>'+
+  '<h1>Учись вместе<br>с <span>Хвостиком'+svg('<path d="M4 10Q104 -3 231 6Q274 9 292 12" stroke="#ffae2b" stroke-width="6" stroke-linecap="round"/>','0 0 296 18','swash')+'</span></h1>'+
+  '<p>Решай задания за свой класс. Если ошибёшься, Хвостик объяснит первый шаг и поможет потренироваться.</p>'+
+  '<div class="startBtns">'+act('authNew','Начать учиться'+rightArrow(),'primary')+'<a id="sampleLesson" href="'+sampleHref()+'">'+icon('play')+'Пробный урок</a></div></div>';
+ const banner='<section class="welcomeHero">'+paintedScene()+copy+'</section>';
+ const shelf='<section class="welcomeClasses" id="welcomeClasses"><div class="introTitle"><h2>Выбери свой класс</h2>'+act('catalogue','Все предметы'+rightArrow(),'textGo')+'</div>'+
+  '<div class="yearRail">'+range(11,1).map(i=>act('year'+i,i,'yearButton','aria-label="'+i+' класс" aria-pressed="'+(i===grade)+'"')).join('')+'</div>'+
+  '<div id="previews" aria-live="polite">'+subjectPreviews()+'</div></section>';
+ const guide='<section id="guide" class="guide"><h2>Как проходит занятие</h2><div class="stepsIntro">'+[
+  ['book','Реши 10 заданий','Выбери урок или проверь знания за четверть. Хочешь сложнее? Открой задания со звёздочкой.'],
+  ['bulb','Разберись в ошибке','В обычном уроке Хвостик покажет решение и даст пять похожих вопросов. Потом попробуешь новый вариант.'],
+  ['cup','Собирай звёзды','За десять верных ответов получишь звезду. В профиле увидишь свой уровень и заработанные баллы.']
+ ].map(([i,h,p])=>'<article>'+icon(i)+'<h3>'+h+'</h3><p>'+p+'</p></article>').join('')+'</div></section>';
+ const faq='<section class="startFAQ" id="faq"><h2>Частые вопросы</h2>'+[
+  ['Можно попробовать без регистрации?','Да. Открой <a href="'+sampleHref()+'" id="faqSample">пробный урок</a>. Он не изменит результаты в твоём профиле.'],
+  ['Как продолжить на другом устройстве?',online?'При регистрации сохрани личный код. На другом устройстве нажми «Войти» и вставь его. На общем компьютере не включай запоминание и выйди из профиля после занятия.':'Это ознакомительная версия. Профиль и результаты остаются в текущем браузере.'],
+  ['Откуда взяты темы?','В основе занятий темы школьной программы Беларуси для 1-11 классов. Порядок может отличаться от школьного, часть тем ещё в работе. Для старших классов есть разборы заданий ЦТ и ЦЭ.'],
+  ['Когда Хвостик даёт подсказки?','Во время тренировок можно попросить подсказку. В контрольных разбор откроется после десятого ответа.']
+ ].map(([q,a])=>'<details><summary>'+q+'</summary><p>'+a+'</p></details>').join('')+'</section>';
+ show('<div class="welcome">'+banner+shelf+guide+faq+'<div class="endIntro">'+fox()+'<b>Начнём с одного урока?</b>'+act('authNew','Создать профиль'+rightArrow(),'primary')+'</div></div>');
+ document.documentElement?.classList.add('introView');
+ nav.innerHTML=act('front',fox()+'<span>Хвостик</span>','logo','aria-label="Хвостик, на главную"')+
+  '<div class="startLinks">'+act('toClasses','Предметы')+act('toGuide','Как заниматься')+act('toFAQ','Вопросы')+'</div>'+act('authLogin','Войти'+rightArrow(),'startLogin')
+}
+function subjectPreviews(){
+ const featured=names.map((_,i)=>i).sort((a,b)=>priority(a)-priority(b)).slice(0,4);
+ function priority(i){return meta[i]?.code==='math'?0:/^Математика|^Алгебра/.test(names[i])?0:names[i]==='Беларуская мова'?1:names[i]==='Русский язык'?2:/Английский/.test(names[i])?3:4}
+ return '<div class="sampleGrid">'+featured.map(i=>act('look'+i,badge(i)+'<span><b>'+names[i]+'</b><small>'+wordLessons(courses[i].length)+'</small></span>','introSubject')).join('')+'</div>'
+}
+function previewYear(i){
+ if(!school[i])return;
+ loadGrade(i);document.getElementById('previews').innerHTML=subjectPreviews();
+ app.querySelectorAll('.yearButton').forEach((b,j)=>b.setAttribute('aria-pressed',i===j+1));
+ app.querySelector('.scenery').outerHTML=paintedScene();
+ nav.querySelector('.logo .brandMark').outerHTML=fox();
+ for(const key of ['sampleLesson','faqSample'])document.getElementById(key).href=sampleHref()
+}
+function startAction(cmd,i){
+ if(cmd==='front')welcomePage(true);
+ else if(cmd==='catalogue')home();
+ else if(cmd.startsWith('year'))previewYear(i);
+ else if(cmd.startsWith('look'))subject(i,0);
+ else if(['toGuide','toFAQ','toClasses'].includes(cmd))document.getElementById(({toGuide:'guide',toFAQ:'faq',toClasses:'welcomeClasses'})[cmd]).scrollIntoView({block:'start'});
+ else return false;
+ return true
+}
+
 'use strict';
 const app=document.getElementById('app'),nav=document.getElementById('nav'),pop=document.getElementById('popup');
 const id=(a=s,b=t)=>a+'_'+b+(hard?'*':'');
@@ -2343,7 +2591,7 @@ const txt=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const act=(cmd,body,cls='',extra='')=>'<button type="button" class="'+cls+'" data-do="'+cmd+'" '+extra+'>'+body+'</button>';
 const primary=(cmd,label,iconName)=>act(cmd,(iconName?icon(iconName):'')+label,'primary');
 function show(body,lang='ru'){
- header();app.lang=lang;app.innerHTML=body;
+ document.documentElement?.classList.remove('introView');header();app.lang=lang;app.innerHTML=body;
  window.scrollTo(0,0);
  const heading=app.querySelector('h1');
  if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}
@@ -2490,7 +2738,7 @@ function perform(cmd,button){
  if(cmd==='pet')return playFox(button);
  if(cmd==='motion')return toggleFox();
  const i=Number(cmd.match(/[0-9]+$/)?.[0]);
- if(extraActions(cmd,i))return;
+ if(signing||accessAction(cmd)||startAction(cmd,i)||extraActions(cmd,i))return;
  if(cmd==='close')return pop.close();
  if(cmd==='help')return help();
  if(cmd==='stats')return stats();
@@ -2515,7 +2763,7 @@ document.addEventListener('click',event=>{
  const el=event.target.closest('button[data-do]');
  if(el&&!el.disabled)perform(el.dataset.do,el)
 });
-pop.addEventListener('click',e=>{if(e.target===pop&&e.clientX<pop.getBoundingClientRect().left||e.target===pop&&e.clientX>pop.getBoundingClientRect().right)pop.close()});
+pop.addEventListener('click',e=>{if(signing)return;if(e.target===pop&&e.clientX<pop.getBoundingClientRect().left||e.target===pop&&e.clientX>pop.getBoundingClientRect().right)pop.close()});
 document.addEventListener('keydown',e=>{
  if(t<0||pop.open||e.target.closest('summary,a,input')||e.ctrlKey||e.altKey||e.metaKey||e.repeat)return;
  if(/^[1-4]$/.test(e.key)){e.preventDefault();select(+e.key-1)}
@@ -2543,7 +2791,9 @@ function speak(){
  window.speechSynthesis.cancel();window.speechSynthesis.speak(sound)
 }
 if(window.addEventListener)window.addEventListener('popstate',openURL);
-openURL();
+pop.addEventListener('cancel',e=>{if(signing)e.preventDefault()});
+pop.addEventListener('close',()=>{if(!pop.open){const field=document.getElementById('personalCode');if(field)pop.innerHTML=''}});
+boot();
 
 </script>
 </body></html>
