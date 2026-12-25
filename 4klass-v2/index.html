@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Хвостик · 1-11 классы Беларуси | Уроки, тренировки и ЦТ</title>
 <meta name="theme-color" content="#f5f8fe">
-<link rel="stylesheet" href="../hvostik/fox-03a425f28e60.css"><style>*{box-sizing:border-box}
+<link rel="stylesheet" href="../hvostik/fox-03a425f28e60.css"><link rel="stylesheet" href="../hvostik/emote-f3836f734805.css"><link rel="stylesheet" href="../hvostik/emote-89b949d4859f.css"><link rel="stylesheet" href="../hvostik/emote-76d0ed96ffde.css"><style>*{box-sizing:border-box}
 :root{font-family:ui-rounded,"SF Pro Rounded","Nunito","Trebuchet MS",system-ui,sans-serif;color:#182e51;background:#f5f8fd;--ink:#182e51;--blue:#2869e9;--gray:#526987;--line:#dfe7f2;--green:#108261;line-height:1.42;letter-spacing:-.01em;font-synthesis:weight;-webkit-font-smoothing:antialiased}
 body,h1,h2,h3,p,button{margin:0}
 button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit;display:inline-flex;align-items:center;justify-content:center;gap:.54rem;font-weight:700;-webkit-tap-highlight-color:transparent;letter-spacing:inherit;transition:background .15s,color .15s,border-color .15s,box-shadow .15s,transform .15s}
@@ -270,7 +270,7 @@ dialog:has(.lesson-card){width:min(680px,94vw)}.lesson-card,.bridge,.paperitem,.
 @media(max-width:680px){.quest{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px 10px}.quest>div{flex-direction:column;grid-column:span 2;gap:0;font-size:.91rem}.quest .miniSkill:first-of-type{grid-column:span 2}.quest .miniSkill{display:flex;justify-content:center;font-size:.87rem;white-space:nowrap}.quest .brandMark{width:34px}.quest b{font-size:.85rem}}
 
 
-/* The fourth-year picture is untouched. The other years use its painted meadow. */
+/* Every class shares the meadow from the fourth-year illustration. */
 .paintedFox{display:inline-block;flex:none;background-repeat:no-repeat;vertical-align:middle;pointer-events:none}
 .logo .paintedFox{display:block;width:49px;height:auto;margin-right:-2px;border-radius:50%;background-color:#e0f4ff}
 .quest .paintedFox{border-radius:50%;background-color:#ffe7c3}
@@ -296,8 +296,6 @@ dialog:has(.foxClasses){width:min(660px,94vw)}
 .yearPortrait .wholeFox{display:block;width:auto;height:var(--growth);max-width:100%}
 .gradeFox>span:last-child{font-size:.97rem;font-weight:760}
 @media(prefers-reduced-motion:no-preference){
- .mentor .wholeFox{animation:waveIn .45s ease-out}
- .happy .mentor .wholeFox{animation:hop .5s ease-out}
  .logo .paintedFox,.yearPortrait .wholeFox{transition:transform .2s}
  .logo:hover .paintedFox{transform:rotate(-7deg)}
  .gradeFox:hover .paintedFox{transform:translateY(-4px)}
@@ -324,6 +322,117 @@ dialog:has(.foxClasses){width:min(660px,94vw)}
 }
 @media(max-width:360px){.hero .primary .ico{display:none}.hero h1{font-size:1.16rem}.hero p{font-size:.8rem}.logo .paintedFox{width:32px}}
 
+
+/* The mascot is a button with a fixed footprint. Poses and effects never
+   participate in layout or capture a tap meant for an answer. */
+.scenery{z-index:0}.hero>div{position:relative;z-index:1}
+.foxMotion{display:block;position:relative;width:100%;padding:0;pointer-events:auto;isolation:isolate;overflow:visible;touch-action:manipulation;border-radius:42%;line-height:1}
+.foxMotion:focus-visible{outline-offset:1px}
+.foxOnHill .foxMotion{height:100%}
+.coach .mentor{width:clamp(85px,9vw,112px);padding:0;align-self:flex-start}
+.coach.think .mentor{transform:none}
+.mentor .foxBody{filter:drop-shadow(0 3px 0 #87593712)}
+.foxMotion span,.foxMotion i{display:block;position:absolute;inset:0;pointer-events:none}
+.foxMotion .pose{left:50%;right:auto;transform:translateX(-50%);background-repeat:no-repeat;opacity:0}
+.foxMotion .pose-read{opacity:1}
+.foxMotion .fur,.foxMotion .limb{background-position:inherit;background-size:inherit;background-repeat:no-repeat}
+.foxMotion .fur{clip-path:var(--body)}
+.foxMotion .limb{clip-path:var(--limb);transform-origin:var(--pivot)}
+.foxMotion .eyelid{inset:auto;opacity:0;border-radius:50%;background:linear-gradient(173deg,#fa8b21 9%,#f79936 44%,#ffe7c6 77%);clip-path:inset(0 0 100% 0)}
+.foxMotion .eyelid:after{content:"";position:absolute;inset:8% 1% 34%;border-radius:50%;border-bottom:clamp(1.6px,.25vw,3px) solid #492412}
+.foxMotion[data-fox="8"] .eyelid{box-shadow:0 -1.5px 0 #562f1d inset}
+.foxMotion:is([data-play="cheer"],[data-play="kind"]) .pose-read{opacity:0}
+.foxMotion[data-play="cheer"] .pose-cheer,.foxMotion[data-play="kind"] .pose-kind{opacity:1}
+.foxFX{z-index:1}
+.foxFX i,.foxFX .ideaLamp,.foxFX .warmHeart{opacity:0}
+.foxFX i:before{content:"";position:absolute;left:45%;top:40%;width:11%;aspect-ratio:1;background:#ffb616;clip-path:polygon(50% 0,65% 33%,100% 40%,75% 65%,81% 100%,50% 81%,19% 100%,25% 65%,0 40%,35% 33%)}
+.foxFX i:nth-child(2n):before{background:#28c3b0;clip-path:polygon(50% 0,63% 33%,100% 50%,63% 65%,50% 100%,37% 65%,0 50%,37% 35%)}
+.foxFX i:nth-child(3n):before{width:7%;background:#ff7968;border-radius:40%;clip-path:none}
+.foxFX .warmHeart,.foxFX .ideaLamp{position:absolute;inset:3% auto auto 3%;width:26%;overflow:visible;filter:drop-shadow(0 2px 1px #67310021)}
+.foxFX .ideaLamp{display:grid;place-items:center;border-radius:50%;aspect-ratio:1;background:#fff0a6;color:#a75312;box-shadow:0 0 0 2px white}
+.ideaLamp .ico{width:74%;height:74%;stroke-width:2.2}
+.foxMotion[data-play="kind"] .warmHeart,.foxMotion[data-play="hint"] .ideaLamp{opacity:1}
+.foxMotion:focus-visible .foxFX:after,.foxMotion:hover .foxFX:after{content:"";position:absolute;right:4%;top:5%;background:#ffb313;width:10%;aspect-ratio:1;clip-path:polygon(50% 0,64% 36%,100% 50%,64% 64%,50% 100%,36% 64%,0 50%,36% 36%)}
+.coach.support .bubble{background:#e7f5fe;color:#24496c}.coach.support .bubble b{color:#145c91}
+.coach .response{display:block;margin-bottom:4px;font-size:1.04em;font-weight:800}
+.foxFact{background:#fff5e3;color:#623e20;border-radius:15px;padding:13px 17px;margin:14px 0 6px;line-height:1.45;overflow-wrap:anywhere}
+.foxFact b{display:block;color:#994007;font-size:.94rem;margin-bottom:3px}
+.motionSetting{width:100%;padding:11px 14px;justify-content:space-between;border-radius:14px;background:#f0f5ff;color:#234a82}
+.motionSetting span{border-radius:18px;padding:6px 13px;background:#617184;color:white;font-size:.89rem}
+.motionSetting[aria-checked=true] span{background:#13755b}
+.motionHelp,.reducedHelp{display:block;color:#425d80;font-weight:560;line-height:1.45;margin:10px 0 14px}
+.reducedHelp{display:none}
+@media(max-width:650px){.coach .mentor{width:clamp(60px,18vw,85px)}.foxFact{font-size:.92rem;padding:11px 13px}}
+@media(prefers-reduced-motion:reduce){.motionSetting,.motionHelp{display:none}.reducedHelp{display:block}}
+/* All transitions between drawings are cuts at the apex of a gesture.
+   Deceleration on take-off, acceleration on landing, then a small rebound. */
+@keyframes foxJump{
+ 0%{transform:translateY(0)}
+ 9%{transform:translateY(3%);animation-timing-function:cubic-bezier(.15,.64,.46,1)}
+ 33%{transform:translateY(-17%);animation-timing-function:cubic-bezier(.54,0,.85,.36)}
+ 57%{transform:translateY(0);animation-timing-function:ease-out}
+ 69%{transform:translateY(-4%);animation-timing-function:ease-in}
+ 81%,100%{transform:translateY(0)}
+}
+@keyframes foxDipper{0%,100%{transform:rotate(0)}30%{transform:rotate(-4deg)}66%{transform:rotate(1deg)}}
+@keyframes turnToChild{0%{opacity:1}11%,100%{opacity:0}}
+@keyframes liftPaw{0%{opacity:0}11%{opacity:1}23%,100%{opacity:0}}
+@keyframes throwPaws{0%{opacity:0}23%,100%{opacity:1}}
+@keyframes greet{0%{opacity:0}7%{opacity:1}93%,100%{opacity:0}}
+@keyframes settle{0%{opacity:1}7%{opacity:0}93%,100%{opacity:1}}
+@keyframes pawAtHeart{0%{opacity:0}11%,100%{opacity:1}}
+@keyframes wagPaw{0%,100%{transform:rotate(0)}24%{transform:rotate(-13deg)}67%{transform:rotate(11deg)}}
+@keyframes turnTail{
+ 0%,60%,85%,100%{transform:rotate(0)}67%{transform:rotate(-6deg)}
+ 73%{transform:rotate(2deg)}79%{transform:rotate(-3deg)}
+}
+@keyframes foxBlink{
+ 0%,31%,34.6%,76%,79.6%,81%,84.6%,100%{opacity:0;clip-path:inset(0 0 100% 0)}
+ 32.3%,33.2%,77.3%,78.2%,82.3%,83.2%{opacity:1;clip-path:inset(0)}
+}
+@keyframes foxStars{
+ 0%{transform:translate(0,0) scale(.2);opacity:0}
+ 15%{opacity:1}
+ 56%{transform:translate(var(--dx),var(--dy)) rotate(var(--spin));opacity:1}
+ 100%{transform:translate(var(--dx),calc(var(--dy) + 25%)) rotate(calc(var(--spin)*1.35)) scale(.35);opacity:0}
+}
+@keyframes warmPulse{
+ 0%,9%{transform:translate(18%,70%) scale(.1);opacity:0}
+ 34%{transform:translate(0,-6%) scale(1.14);opacity:1}
+ 48%,78%,100%{transform:scale(1)}
+ 63%{transform:scale(1.15)}
+}
+@keyframes flashIdea{
+ 0%{transform:translateY(22%) scale(.3);opacity:0}
+ 44%{transform:translateY(-7%) scale(1.13);opacity:1}
+ 70%{transform:scale(.97)}100%{transform:scale(1)}
+}
+@media(prefers-reduced-motion:no-preference){
+ html:not(.stillFox) .foxMotion .pose-read .limb{animation:turnTail 6.4s ease-in-out infinite}
+ html:not(.stillFox) .foxMotion .eyelid{animation:foxBlink 7.8s linear infinite}
+ html:not(.stillFox) [data-play="wave"] .pose-read{animation:settle 1.72s step-end}
+ html:not(.stillFox) [data-play="wave"] .pose-wave{animation:greet 1.72s step-end}
+ html:not(.stillFox) [data-play="wave"] .pose-wave .limb{animation:wagPaw .47s .12s ease-in-out 3}
+ html:not(.stillFox) [data-play="cheer"] .foxBody{animation:foxJump .89s ease-in-out}
+ html:not(.stillFox) [data-play="cheer"] .pose-read,
+ html:not(.stillFox) [data-play="kind"] .pose-read{animation:turnToChild .89s step-end}
+ html:not(.stillFox) [data-play="cheer"] .pose-wave{animation:liftPaw .89s step-end}
+ html:not(.stillFox) [data-play="cheer"] .pose-cheer{animation:throwPaws .89s step-end}
+ html:not(.stillFox) [data-play="cheer"] .foxFX i:nth-child(-n+6),
+ html:not(.stillFox) .jackpot .foxFX i{animation:foxStars 1.09s var(--lag) ease-out both}
+ html:not(.stillFox) .jackpot .foxFX i:nth-child(n+7){animation-delay:.57s;animation-duration:1.18s}
+ html:not(.stillFox) [data-play="kind"] .foxBody{transform-origin:50% 96%;animation:foxDipper .85s ease-in-out}
+ html:not(.stillFox) [data-play="kind"] .pose-kind{animation:pawAtHeart .89s step-end}
+ html:not(.stillFox) [data-play="kind"] .warmHeart{animation:warmPulse 1.32s ease-out}
+ html:not(.stillFox) [data-play="hint"] .ideaLamp{animation:flashIdea .62s ease-out}
+}
+.stillFox .gradeFox:hover .paintedFox,.stillFox .logo:hover .paintedFox{transform:none}
+.stillFox [data-play="wave"].greeted .pose-wave{opacity:1}
+.stillFox [data-play="wave"].greeted .pose-read{opacity:0}
+@media(prefers-reduced-motion:reduce){
+ [data-play="wave"].greeted .pose-wave{opacity:1}
+ [data-play="wave"].greeted .pose-read{opacity:0}
+}
 </style>
 </head>
 <body>
@@ -1737,8 +1846,8 @@ function fox(g=grade,framing='face'){
 }
 function paintedScene(){
  const [,,w,h,,,,height]=foxYears[grade-1];
- const heroFox=grade===4?'':'<span class="foxOnHill" style="height:'+height+'%;width:'+(height*w/(3*h)).toFixed(4)+'%">'+fox(grade,'whole')+'</span>';
- return '<span aria-hidden="true" class="scenery"><span class="hill'+(grade===4?' originalScene':'')+'">'+heroFox+'</span></span>'
+ const heroFox='<span class="foxOnHill" style="height:'+height+'%;width:'+(height*w/(3*h)).toFixed(4)+'%">'+liveFox(grade,'welcome')+'</span>';
+ return '<span class="scenery"><span class="hill">'+heroFox+'</span></span>'
 }
 
 const ways={
@@ -1804,7 +1913,7 @@ function surprise(){
  const {l,k,n}=chooseQuest(++questSpin);
  const {use,list}=keyInfo(questA,k);
  const fact=oneDiscovery(questA,k,n+questSpin);
- modal('Открытие Хвостика',says(txt(fact),'happy','','А ты знаешь?')+'<div class="discovery"><b>'+txt(l.title)+'</b><p>'+txt(use)+'</p></div><div class="chips">'+primary('tryQuest','К заданию','play')+act('surprise','Ещё один факт','plain')+'</div>')
+ modal('Открытие Хвостика',says(txt(fact),'welcome','','А ты знаешь?')+'<div class="discovery"><b>'+txt(l.title)+'</b><p>'+txt(use)+'</p></div><div class="chips">'+primary('tryQuest','К заданию','play')+act('surprise','Ещё один факт','plain')+'</div>')
 }
 
 const oddities={
@@ -1845,7 +1954,7 @@ function oneDiscovery(a,k,seed){
 
 
 function says(line,mood='idle',actions='',name=''){
- return '<aside class="coach '+(mood==='graduation'?'happy':mood)+'"><div class="mentor">'+fox(grade===11&&mood==='graduation'?12:grade,'whole')+'</div><div class="bubble"><b>'+(name||tr('Хвостик','Хвосцік'))+'</b><div>'+line+'</div>'+(actions?'<div class="foxActions">'+actions+'</div>':'')+'</div></aside>'
+ return '<aside class="coach '+(['graduation','victory'].includes(mood)?'happy':mood)+'"><div class="mentor">'+liveFox(grade===11&&mood==='graduation'?12:grade,mood)+'</div><div class="bubble"><b>'+(name||tr('Хвостик','Хвосцік'))+'</b><div>'+line+'</div>'+(actions?'<div class="foxActions">'+actions+'</div>':'')+'</div></aside>'
 }
 const stepTips={
  area:'Представь пол в клетку. Сколько квадратов со стороной 1 м в одном ряду? А сколько рядов?',
@@ -1888,7 +1997,7 @@ function hint(){
  const z=rec(),e=current(z),node=document.getElementById('foxSay');
  if(!node||node.dataset.hint||!e||tasks[s][t].control&&z.stage==='test'||z.answer!==null)return;
  node.innerHTML=hintFor(e)+(e.opts.length>2?act('less',tr('Убрать один неверный ответ','Прыбраць адзін памылковы адказ'),'coachlink'):'');
- node.dataset.hint='yes';node.setAttribute('aria-live','polite');node.closest('.coach').classList.add('think')
+ node.dataset.hint='yes';node.setAttribute('aria-live','polite');const coach=node.closest('.coach');coach.classList.add('think');playFox(coach.querySelector('.foxMotion'),'hint')
 }
 function fewer(){
  const z=rec(),e=current(z);if(!e||z.answer!==null||tasks[s][t].control&&z.stage==='test')return;
@@ -1898,9 +2007,31 @@ function fewer(){
  if(pick===j){pick=null;app.querySelector('[data-do="check"]').disabled=true}
  app.querySelector('[data-do="less"]').disabled=true
 }
-function factCard(e,ok=true){
+function factCard(e){
  const [title,more]=e.discovery||tipFor(e,s,0);
- return says(txt(more),ok?'happy':'think','',txt(title))
+ return '<aside class="foxFact"><b>'+txt(title)+'</b>'+txt(more)+'</aside>'
+}
+
+function answerCoach(e,z,ok,review=false){
+ let streak=0;
+ for(let j=z.idx;j>=0&&z.results[j];j--)streak++;
+ const milestone=[3,5,8].includes(streak);
+ const encouragement=[
+  tr('Я рядом. Давай по шагам.','Я побач. Пойдзем па кроках.'),
+  tr('Ошибаться можно. Попробуем вместе?','Памыляцца можна. Паспрабуем разам?'),
+  tr('Давай найдём, где запутались.','Давай знойдзем, дзе заблыталіся.')
+ ];
+ const praise=[
+  tr('Верно! Дай пять!','Правільна! Дай пяць!'),
+  tr('Точно! У тебя получается.','Дакладна! У цябе атрымліваецца.'),
+  tr('Отлично! Так держать!','Выдатна! Так трымаць!'),
+  tr('Верно! Идём дальше?','Правільна! Ідзём далей?')
+ ];
+ let message=ok?praise[z.idx%praise.length]:encouragement[(z.idx+z.attempt-1)%encouragement.length];
+ if(milestone)message=streak+tr(' верных подряд! Дай пять!',' запар без памылак! Дай пяць!');
+ if(ok&&z.stage==='practice'&&streak===1)message=tr('Вот и получилось!','Вось і атрымалася!');
+ const line='<span role="status" class="response">'+message+'</span>'+(review?hintFor(e):txt(e.ex));
+ return says(line,!ok?'support':milestone?'victory':'happy')
 }
 
 const server=typeof window!=='undefined'&&window.HVOSTIK_SERVER===true;
@@ -1996,6 +2127,89 @@ function profileAction(cmd,i){
  }return true
 }
 
+// Per-pose source rectangles from the 1448 × 1086 transparent drawings.
+const poseRects={
+ cheer:[[44,48,292,283],[383,22,302,310],[739,16,308,318],[1086,11,315,323],[33,360,314,339],[379,360,308,339],[733,357,315,341],[1089,351,320,348],[29,718,316,355],[373,714,321,360],[725,714,335,360],[1086,710,329,363]],
+ kind:[[47,42,275,291],[396,19,281,316],[743,12,300,325],[1088,9,317,331],[33,367,295,335],[388,363,296,340],[740,358,304,346],[1100,354,309,351],[29,720,309,359],[381,715,308,365],[731,715,318,364],[1096,720,311,360]],
+ wave:[[44,57,282,279],[388,22,291,317],[745,21,299,319],[1099,19,313,324],[32,371,306,336],[385,371,307,336],[743,365,306,342],[1103,367,312,341],[32,730,307,349],[383,730,306,349],[743,726,313,353],[1104,721,308,358]],
+};
+// Each drawing has its own eye, tail and paw positions. Coordinates refer to
+// the unscaled sheets, so the joints also work in the small mobile portraits.
+const foxEyes=[
+ [[174,156,17,18],[229,151,17,18]],[[515,145,17,17],[572,130,17,19]],
+ [[885,141,14,12],[939,131,16,14]],[[1221,131,14,17],[1283,130,17,18]],
+ [[202,470,19,18],[255,453,13,16]],[[522,491,15,14],[575,475,17,17]],
+ [[882,465,13,15],[933,456,16,17]],[[1244,483,12,12],[1297,472,16,14]],
+ [[177,831,14,12],[226,815,16,16]],[[528,820,11,11],[574,809,15,13]],
+ [[888,836,13,11],[933,825,15,14]],[[1239,813,12,14],[1290,819,17,13]]
+];
+const tails=[[112,186],[455,183],[801,188],[1139,198],[89,552],[441,545],
+ [791,549],[1150,567],[88,920],[440,926],[786,932],[1153,932]];
+const paws=[[108,173],[455,171],[823,168],[1164,165],[110,513],[457,514],
+ [814,511],[1173,510],[99,875],[456,878],[806,873],[1164,873]];
+const percentOf=(n,d)=>(100*n/d).toFixed(3)+'%';
+function joints(rect,ax,ay,side){
+ const [x,y,w,h]=rect;
+ const p=(a,b)=>percentOf(ax+a-x,w)+' '+percentOf(ay+b-y,h);
+ // Overlap the moving joint under the stationary fur at the wrist / tail root.
+ if(side==='paw')return '--pivot:'+p(14,29)+';--limb:polygon('+[p(-39,-33),p(26,-34),p(32,-16),p(30,14),p(36,42),p(-12,33),p(-39,14)].join()+');--body:polygon(0 0,100% 0,100% 100%,0 100%,0 '+percentOf(ay+24-y,h)+','+[p(-12,24),p(24,28),p(23,-16),p(14,-33),p(-39,-33)].join()+',0 '+percentOf(ay-33-y,h)+')';
+ const limit=Math.min(26,x+w-ax);
+ return '--pivot:'+p(-16,83)+';--limb:polygon(0 0,'+p(limit,-12)+','+p(limit,19)+','+p(11,49)+','+p(8,79)+','+p(-12,103)+',0 '+percentOf(ay+103-y,h)+');--body:polygon('+p(limit-3,-14)+','+p(limit-3,14)+','+p(6,45)+','+p(1,79)+',0 '+percentOf(ay+82-y,h)+',0 100%,100% 100%,100% 0,'+percentOf(ax+limit-3-x,w)+' 0)'
+}
+function spriteLayer(g,pose){
+ const neutral=pose==='read',base=foxYears[g-1];
+ const rect=neutral?base:poseRects[pose][g-1];
+ const [x,y,w,h]=rect;
+ const sizing='width:'+percentOf(w*base[3],h*base[2])+';background-size:'+percentOf(1448,w)+' '+percentOf(1086,h)+';background-position:'+percentOf(x,1448-w)+' '+percentOf(y,1086-h)+';';
+ let parts='',joint='';
+ if(neutral||pose==='wave'){
+  joint=joints(rect,...(neutral?tails:paws)[g-1],neutral?'tail':'paw');
+  const texture=neutral?' paintedFox':'';
+  parts='<i class="fur'+texture+'"></i><i class="limb'+texture+'"></i>';
+  if(neutral)parts+=foxEyes[g-1].map(([a,b,r,d])=>'<i class="eyelid" style="left:'+percentOf(a-r-x,w)+';top:'+percentOf(b-d-y,h)+';width:'+percentOf(2*r,w)+';height:'+percentOf(2*d,h)+'"></i>').join('')
+ }
+ return '<span class="pose pose-'+pose+'" style="'+sizing+joint+'">'+parts+'</span>'
+}
+function foxEffects(){
+ const beams=[[-49,-46,-37],[-23,-62,40],[22,-59,-19],[47,-48,37],[54,-13,95],[-48,-8,28],[-42,-24,126],[35,-41,-90],[8,-67,67],[-13,-50,-34]];
+ return '<span class="foxFX">'+beams.map(([x,y,r],j)=>'<i style="--dx:'+x+'%;--dy:'+y+'%;--spin:'+r+'deg;--lag:'+(145+j%3*67)+'ms"></i>').join('')+
+ '<svg class="warmHeart" viewBox="0 0 32 30"><path fill="#fb6b76" stroke="#fff" stroke-width="1.8" d="M16 28C-9 13 5 -6 16 6C27 -6 41 13 16 28Z"/><path stroke="#fff" stroke-linecap="round" stroke-width="2" d="M7 11Q7 8 10 7"/></svg><span class="ideaLamp">'+icon('bulb')+'</span></span>'
+}
+function liveFox(g,mood='idle'){
+ const success=['happy','graduation','victory'].includes(mood);
+ const state=success?'cheer':mood==='support'?'kind':mood==='welcome'?'wave':mood==='think'?'hint':'read';
+ const label=success||mood==='support'?tr('Повторить реакцию Хвостика','Паўтарыць рэакцыю Хвосціка'):tr('Помахать Хвостику','Памахаць Хвосціку');
+ const [,,w,h]=foxYears[g-1];
+ const layers=['read','wave',...(success?['cheer']:mood==='support'?['kind']:[])];
+ return act('pet','<span class="performance" aria-hidden="true"><span class="foxBody">'+layers.map(p=>spriteLayer(g,p)).join('')+'</span>'+foxEffects()+'</span>','foxMotion'+(['graduation','victory'].includes(mood)?' jackpot':''),'style="aspect-ratio:'+w+'/'+h+'" aria-label="'+label+'" title="'+label+'" data-fox="'+g+'" data-play="'+state+'"')
+}
+function playFox(button,request){
+ if(!button)return;
+ const state=button.dataset.play;
+ const action=request||(['cheer','kind'].includes(state)?state:'wave');
+ // Replace only the decorative track. Focus, answer and lesson state stay put.
+ const tracks=button.firstElementChild;
+ button.dataset.play=action;
+ if(action==='wave')button.classList.toggle('greeted');
+ tracks.replaceWith(tracks.cloneNode(true));
+}
+function motionPreference(){
+ document.documentElement?.classList.toggle('stillFox',!readLocal('hv.motion',true))
+}
+function motionSetting(){
+ const enabled=readLocal('hv.motion',true);
+ return act('motion','Анимация Хвостика <span>'+(enabled?'Вкл':'Выкл')+'</span>','motionSetting','role="switch" aria-checked="'+enabled+'" aria-label="Анимация Хвостика"')+'<small class="motionHelp">Нажми на лисёнка, чтобы дать пять или ещё раз увидеть его реакцию.</small><small class="reducedHelp">Движение ограничено в настройках устройства.</small>'
+}
+function toggleFox(){
+ const enabled=!readLocal('hv.motion',true);
+ keep('hv.motion',enabled);motionPreference();
+ const control=pop.querySelector('[data-do="motion"]');
+ control?.setAttribute('aria-checked',String(enabled));
+ if(control)control.querySelector('span').textContent=enabled?'Вкл':'Выкл'
+}
+motionPreference();
+
+
 function header(){
  nav.innerHTML=act('home',fox()+'<span>Хвостик</span>','logo','aria-label="Хвостик, к предметам"')+act('choose',grade+' класс ⌄','grade')+'<div class="spacer"></div>'+(userSession?'<small id="status" role="status">'+txt(serverState)+'</small>':'')+act('stats',icon('cup')+'<span>'+xp()+' XP</span>','stats','aria-label="Мои успехи и рейтинг"')+act('profile','<span class="letter">'+txt(Array.from(alias())[0].toUpperCase())+'</span><span>'+txt(alias())+'</span>','identity','aria-label="Профиль ученика"')+act('help',icon('help'),'help','aria-label="Как заниматься"')
 }
@@ -2069,9 +2283,9 @@ function reviewWork(z){
  const list=z.main.map((e,j)=>{
  const ok=z.answers[j]===e.a;
  if(!ok)mistakes++;
- return '<details class="paperitem"><summary>'+(ok?'✓ ':'× ')+(j+1)+'. '+txt(e.q)+'</summary>'+ (e.passage?'<p>'+txt(e.passage)+'</p>':'')+'<p>'+txt(e.body)+'</p>'+diagram(e.diagram)+'<p>'+tr('Твой ответ','Твой адказ')+' · '+txt(z.answers[j])+'</p><p><strong>'+txt(e.a)+'</strong> · '+txt(e.ex)+'</p>'+factCard(e,ok)+(ok?'':explanation(e)+primary('drill'+j,tr('5 заданий по теме','5 заданняў па тэме')) )+'</details>'
+ return '<details class="paperitem"><summary>'+(ok?'✓ ':'× ')+(j+1)+'. '+txt(e.q)+'</summary>'+ (e.passage?'<p>'+txt(e.passage)+'</p>':'')+'<p>'+txt(e.body)+'</p>'+diagram(e.diagram)+'<p>'+tr('Твой ответ','Твой адказ')+' · '+txt(z.answers[j])+'</p><p><strong>'+txt(e.a)+'</strong> · '+txt(e.ex)+'</p>'+factCard(e)+(ok?'':explanation(e)+primary('drill'+j,tr('5 заданий по теме','5 заданняў па тэме')) )+'</details>'
  }).join('');
- return playerFrame('<h2>'+tr('Результат','Вынік')+' · '+z.mark+' / 10</h2>'+says(mistakes?tr('Открой строку с ошибкой. Посмотрим решение и потренируемся на пяти примерах.','Адкрый радок з памылкай. Разбяром рашэнне і патрэніруемся.'):tr('Все ответы верны! Выбери вопрос и посмотри интересный факт.','Усе адказы правільныя! Адкрый пытанне і паглядзі цікавы факт.'),mistakes?'think':tasks[s][t].year&&grade===11?'graduation':'happy')+list+'<div class="buttons">'+primary('again'+t,tr('Новый вариант','Новы варыянт'))+act('back',tr('К урокам','Да ўрокаў'),'plain')+'</div>',z)
+ return playerFrame('<h2>'+tr('Результат','Вынік')+' · '+z.mark+' / 10</h2>'+says(mistakes?tr('Я рядом! Открой строку с ошибкой. Посмотрим решение и потренируемся на пяти примерах.','Я побач! Адкрый радок з памылкай. Разбяром рашэнне і патрэніруемся.'):tr('Все ответы верны! Выбери вопрос и посмотри интересный факт.','Усе адказы правільныя! Адкрый пытанне і паглядзі цікавы факт.'),mistakes?'support':tasks[s][t].year&&grade===11?'graduation':'victory')+list+'<div class="buttons">'+primary('again'+t,tr('Новый вариант','Новы варыянт'))+act('back',tr('К урокам','Да ўрокаў'),'plain')+'</div>',z)
 }
 function extraActions(cmd,i){
  if(profileAction(cmd,i))return true;
@@ -2196,16 +2410,15 @@ function render(){
  if(z.stage==='finish'){if(tasks[s][t].control)return reviewWork(z);
   const l=tasks[s][t],idx=tasks[s].findIndex((v,i)=>v.c===l.c&&i>t&&!get(s,i).done);
   const btn=idx>=0?primary('start'+idx,tasks[s][idx].control?tasks[s][idx].title:tasks[s][idx].n?tr('Следующий урок','Наступны ўрок'):tr('Тест за четверть','Тэст за чвэрць'),'play'):primary('back',tr('К урокам','Да ўрокаў'),'list');
-  return playerFrame(says(tr('Отличная работа! ','Цудоўная праца! ')+txt(z.lastTip?.[1]||keyInfo(s,l.keys[0]).use),'happy')+'<div class="finish">'+icon('cup','trophy')+'<h2>'+tr('Все 10 ответов верны!','Усе 10 адказаў правільныя!')+'</h2><p>'+tr('Пройдено по предмету ','Пройдзена па прадмеце ')+done(s)+' / '+tasks[s].length+'.</p><div class="buttons">'+btn+act('again'+t,icon('reset')+tr('Новый вариант','Новы варыянт'),'plain')+'</div></div>',z)
+  return playerFrame(says(tr('Отличная работа! ','Цудоўная праца! ')+txt(z.lastTip?.[1]||keyInfo(s,l.keys[0]).use),'victory')+'<div class="finish">'+icon('cup','trophy')+'<h2>'+tr('Все 10 ответов верны!','Усе 10 адказаў правільныя!')+'</h2><p>'+tr('Пройдено по предмету ','Пройдзена па прадмеце ')+done(s)+' / '+tasks[s].length+'.</p><div class="buttons">'+btn+act('again'+t,icon('reset')+tr('Новый вариант','Новы варыянт'),'plain')+'</div></div>',z)
  }
  const e=current(z),practice=z.stage==='practice',isReview=z.stage==='review',marked=z.answer!==null,yes=z.answer===e.a;
  const body=e.body?'<div class="bodytext '+(e.body.length<27?'big':'')+'">'+txt(e.body)+'</div>':'';
  const passage=e.passage?'<div class="passage">'+txt(e.passage)+'</div>':'';
  const question=(marked?'':coachCard(e,z))+passage+'<div class="question"><h2>'+txt(e.q)+'</h2>'+body+hearable(e,marked)+diagram(e.diagram)+'</div>';
- const note='<div class="feedback '+(yes?'positive':'negative')+'" role="status"><strong>'+icon(yes?'check':'bulb')+(yes?tr('Верно!','Правільна!'):tr('Разберём вместе','Разбяром разам'))+'</strong><span>'+txt(e.ex)+'</span></div>';
  if(isReview){
   const detail=passage+'<div class="reviewQ">'+txt(e.q)+' '+txt(e.body)+'</div>';
-  return playerFrame(says(hintFor(e),'think')+'<div class="review"><h2>'+tr('Давай разберём ошибку','Давай разбяром памылку')+'</h2>'+detail+diagram(e.diagram)+'<div class="comparison"><div>'+tr('Твой ответ','Твой адказ')+'<strong>'+txt(z.answer)+'</strong></div><div>'+tr('Правильный ответ','Правільны адказ')+'<strong>'+txt(e.a)+'</strong></div></div><p class="worked">'+txt(e.ex)+'</p>'+hearable(e,true)+explanation(e)+factCard(e,false)+'<div class="footaction"><span>'+tr('После тренировки тебя ждёт новый тест.','Пасля трэніроўкі цябе чакае новы тэст.')+'</span>'+primary('practice',tr('Решить 5 заданий','Выканаць 5 заданняў'),'play')+'</div></div>',z)
+  return playerFrame(answerCoach(e,z,false,true)+'<div class="review"><h2>'+tr('Давай разберём ошибку','Давай разбяром памылку')+'</h2>'+detail+diagram(e.diagram)+'<div class="comparison"><div>'+tr('Твой ответ','Твой адказ')+'<strong>'+txt(z.answer)+'</strong></div><div>'+tr('Правильный ответ','Правільны адказ')+'<strong>'+txt(e.a)+'</strong></div></div><p class="worked">'+txt(e.ex)+'</p>'+hearable(e,true)+explanation(e)+factCard(e)+'<div class="footaction"><span>'+tr('После тренировки тебя ждёт новый тест.','Пасля трэніроўкі цябе чакае новы тэст.')+'</span>'+primary('practice',tr('Решить 5 заданий','Выканаць 5 заданняў'),'play')+'</div></div>',z)
  }
  const opts=e.opts.map((o,i)=>{
  const chosen=marked&&z.answer===o,right=marked&&e.a===o;
@@ -2214,8 +2427,12 @@ function render(){
  const last=practice&&z.idx===4;
  const btn=marked?primary('next',last?tr('Начать новый тест','Пачаць новы тэст'):z.idx===9?tr('Мой результат','Мой вынік'):tr('Дальше','Далей'),last?'play':null):act('check',tasks[s][t].control&&!practice?tr('Ответить','Адказаць'):tr('Проверить','Праверыць'),'primary','disabled');
  const caption=last&&marked?tr('Тренировка завершена. Верно ','Трэніроўка завершана. Правільна ')+z.drillScore+tr(' из 5. Теперь 10 новых вопросов.',' з 5. Цяпер 10 новых пытанняў.'):marked?'':tr('Выбери один ответ.','Выберы адзін адказ.');
- playerFrame(question+'<div class="answers n'+e.opts.length+(e.opts.some(q=>q.length>36)?' wide':'')+'">'+opts+'</div>'+(marked?note+factCard(e,yes)+(yes?'':explanation(e)):'')+'<div class="footaction"><span aria-live="polite">'+caption+'</span>'+btn+'</div>',z);
- if(marked)app.querySelector('.footaction').scrollIntoView({block:'nearest',behavior:'instant'})
+ playerFrame(question+'<div class="answers n'+e.opts.length+(e.opts.some(q=>q.length>36)?' wide':'')+'">'+opts+'</div>'+(marked?answerCoach(e,z,yes)+factCard(e)+(yes?'':explanation(e)):'')+'<div class="footaction"><span aria-live="polite">'+caption+'</span>'+btn+'</div>',z);
+ if(marked){
+  app.querySelector('.footaction').scrollIntoView({block:'nearest',behavior:'instant'});
+  const feedback=app.querySelector('.coach');
+  if(feedback.getBoundingClientRect?.().top<80)feedback.scrollIntoView({block:'center',behavior:'instant'})
+ }
 }
 function select(i){
  const z=rec();if(!z||app.querySelector('[data-do="pick'+i+'"]')?.disabled||z.answer!==null||!['test','practice'].includes(z.stage)||!current(z).opts[i])return;
@@ -2251,7 +2468,7 @@ function modal(title,content){
  if(!pop.open)pop.showModal()
 }
 function help(){
- modal('Как заниматься?', '<div class="instructions">'+['Хвостик подскажет первый шаг. В контрольной разбор и факты появятся после десятого ответа.','Выбери предмет и четверть. Можно открыть отдельный урок или тест за всю четверть.','Выбери ответ и нажми «Проверить». На клавиатуре работают цифры от 1 до 4 и Enter.','Если ошибёшься, прочитай объяснение. Повтори правило и реши 5 заданий по этой теме.','После пятого задания нажми «Начать новый тест». В нём будет 10 новых вопросов по выбранной теме.','Ответь верно на все 10 вопросов подряд, чтобы получить звезду.'].map((p,i)=>'<div><b>'+(i+1)+'</b><p>'+p+'</p></div>').join('')+'</div><p class="muted">'+(userSession?'Прогресс сохраняется на сервере. Для входа на другом устройстве понадобится твой код.':saved?'Прогресс хранится в этом браузере. Если выйдешь к списку тестов, сможешь вернуться к тому же заданию.':'Браузер отключил хранение прогресса. Не закрывай страницу, пока занимаешься.')+'</p>'+primary('close','Всё понятно'))
+ modal('Как заниматься?', motionSetting()+'<div class="instructions">'+['Хвостик подскажет первый шаг. В контрольной разбор и факты появятся после десятого ответа.','Выбери предмет и четверть. Можно открыть отдельный урок или тест за всю четверть.','Выбери ответ и нажми «Проверить». На клавиатуре работают цифры от 1 до 4 и Enter.','Если ошибёшься, прочитай объяснение. Повтори правило и реши 5 заданий по этой теме.','После пятого задания нажми «Начать новый тест». В нём будет 10 новых вопросов по выбранной теме.','Ответь верно на все 10 вопросов подряд, чтобы получить звезду.'].map((p,i)=>'<div><b>'+(i+1)+'</b><p>'+p+'</p></div>').join('')+'</div><p class="muted">'+(userSession?'Прогресс сохраняется на сервере. Для входа на другом устройстве понадобится твой код.':saved?'Прогресс хранится в этом браузере. Если выйдешь к списку тестов, сможешь вернуться к тому же заданию.':'Браузер отключил хранение прогресса. Не закрывай страницу, пока занимаешься.')+'</p>'+primary('close','Всё понятно'))
 }
 function stats(){
  const rows=Object.entries(data.records);
@@ -2260,7 +2477,9 @@ function stats(){
  const bar=names.map((sub,a)=>'<div class="statline"><strong>'+sub+'</strong><span>'+done(a)+' / '+tasks[a].length+'</span></div><span class="track"><i style="width:'+100*done(a)/tasks[a].length+'%"></i></span>').join('');
  modal('Мои успехи · '+grade+' класс',rewards()+bar+'<div class="metric">'+icon('cup')+'<div>Завершено тренировок <b>'+sums[0]+'</b><br>Заданий на закрепление <b>'+sums[1]+'</b></div></div>'+(weak.length?'<h3>Какие темы повторяли</h3><div class="weak">'+weak.slice(0,12).map(x=>'<div><span>'+rules[x.rule].title+'</span><small>'+rules[x.rule].pages+'</small></div>').join('')+'</div>':'<p class="muted">Здесь появятся темы, которые стоит повторить.</p>')+(rows.length&&!userSession?act('reset','Сбросить прогресс','reset'):''))
 }
-function perform(cmd){
+function perform(cmd,button){
+ if(cmd==='pet')return playFox(button);
+ if(cmd==='motion')return toggleFox();
  const i=Number(cmd.match(/[0-9]+$/)?.[0]);
  if(extraActions(cmd,i))return;
  if(cmd==='close')return pop.close();
@@ -2285,7 +2504,7 @@ function perform(cmd){
 }
 document.addEventListener('click',event=>{
  const el=event.target.closest('button[data-do]');
- if(el&&!el.disabled)perform(el.dataset.do)
+ if(el&&!el.disabled)perform(el.dataset.do,el)
 });
 pop.addEventListener('click',e=>{if(e.target===pop&&e.clientX<pop.getBoundingClientRect().left||e.target===pop&&e.clientX>pop.getBoundingClientRect().right)pop.close()});
 document.addEventListener('keydown',e=>{
