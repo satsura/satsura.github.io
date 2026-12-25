@@ -265,6 +265,8 @@ dialog:has(.lesson-card){width:min(680px,94vw)}.lesson-card,.bridge,.paperitem,.
 @media(max-width:800px){.gradeRail{gap:6px}.gradeRail span{display:none}.quick,.papers{gap:9px}.quickLink{font-size:.95rem;gap:6px}.identity span:last-child{display:none}.topicRow{padding-right:10px}.phase{display:none}.paper{flex-wrap:wrap;gap:5px}.aboutLesson{font-size:.82rem}.nav{gap:8px}}
 @media(max-width:650px){.newHero{min-height:180px}.newHero>div{max-width:62%}.newHero .foxHero{left:80%;width:30%}.gradeRail{margin-top:12px;gap:4px}.numGrade{font-size:.89rem;height:34px;border-radius:9px}.quick{grid-template-columns:1fr 1fr}.quickLink{min-height:42px;font-size:.9rem}.gradeFox{font-size:.84rem}.hero{margin:14px 0}.topicRow{flex-direction:column;align-items:start;gap:0;padding:0}.topicRow .row{padding-bottom:5px}.aboutLesson{margin:3px 0 13px 62px;padding:7px 11px}.mentor{width:44px}.coach{gap:9px;margin-top:12px}.bubble{padding:10px 12px;font-size:.92rem}.coachlink{font-size:.83rem;padding:7px 9px}.paper{font-size:.91rem}.paper small{width:100%}.levels .miniSkill{flex:1;font-size:.91rem;padding:9px 6px}.levels{gap:6px}.levels .miniSkill{text-align:center}.logo .brandMark{width:31px}.stats{display:flex}.letter{width:31px;height:31px}.nav{gap:6px;position:relative}#status{font-size:.7rem;background:#fff;position:absolute;top:100%;right:0}.foxClasses{grid-template-columns:repeat(3,1fr)}.living,.bridge{padding:14px}.chips .miniSkill{font-size:.86rem;padding:8px 10px}}
 @media(max-width:410px){.logo span{font-size:1.1rem}.nav{gap:4px}.nav .grade{padding:5px 6px}.stats{padding:6px}.hero .primary{font-size:.84rem}.paper .ico{display:none}.coach .mentor{width:39px}.aboutLesson{margin-left:55px}.levels .miniSkill{font-size:.83rem}}@media(max-width:354px){.logo span{display:none}}
+.quest{display:flex;align-items:center;background:#fff3df;border-radius:16px;gap:14px;margin:15px 0 4px;padding:12px 16px}.quest>div{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;flex:1}.quest b{color:#964608}.quest .brandMark{overflow:visible}.quest .miniSkill{background:#fff;color:#8f400e}.quest .miniSkill:first-of-type{background:#ffd595;color:#74310d}.quest .miniSkill:hover{box-shadow:0 0 0 2px #eb983d}.discovery{margin:24px 0 10px}
+@media(max-width:680px){.quest{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px 10px}.quest>div{flex-direction:column;grid-column:span 2;gap:0;font-size:.91rem}.quest .miniSkill:first-of-type{grid-column:span 2}.quest .miniSkill{display:flex;justify-content:center;font-size:.87rem;white-space:nowrap}.quest .brandMark{width:34px}.quest b{font-size:.85rem}}
 </style>
 </head>
 <body>
@@ -1323,8 +1325,8 @@ function bridge(keys,src,label,lesson,why,steps=''){
 bridge('small build place cmp digits add sub smallops',0,'А3','Сравнение чисел','Проверка разрядов помогает сравнить десятичные дроби. Сначала сравни целые части, затем десятые и сотые.','Впиши нули справа. 0,72 = 0,720. Теперь сравни 720 и 702 тысячных. Первая дробь больше.');
 bridge('ineq',0,'А2','Неравенства','При выборе диапазона проверяй, подходят ли его границы. Такой же приём помогает выбрать тариф с ограничением.');
 bridge('part whole left percent fraction peri doubleX price cash change',0,'А14','Проценты и периметр','В задаче о клумбе нужно было перевести процент в длину и найти границы периметра.','Даны стороны 4 м и 4 × 2,5 = 10 м. Третья не короче 120% от 10 м, то есть 12 м. По правилу треугольника она короче 4 + 10 = 14 м. Прибавляем 14 м к обеим границам. Получаем 26 ≤ P < 28 м.');
-bridge('area side land len sq geom',0,'В5','Площадь трапеции','В младших классах находишь площадь по размерам. На ЦТ понадобится ещё разбить сложную фигуру на части и сравнить основания.','Диагональ разделена на отрезки 6 и 4. Из подобия двух треугольников основания относятся как 6 к 4. Треугольники с основаниями на параллельных сторонах и общей высотой имеют площади в том же отношении. Меньшая часть равна 20, большая равна 20 × 6 : 4 = 30. Вместе 50 квадратных единиц.');
-bridge('time speed away gapX meet catchX cal motion',0,'В11','Совместная работа и время','Как и в движении, нужно связать время с тем, сколько удаётся сделать за час. В задании сравнивались два порядка работы и минуты переводились в часы.');
+bridge('area side land len sq geom',0,'В5','Площадь трапеции','Известна площадь одного треугольника внутри трапеции и длины двух частей диагонали. Нужно найти площадь всей фигуры.','Диагональ разделена на отрезки 6 и 4. Из подобия двух треугольников основания относятся как 6 к 4. Треугольники с основаниями на параллельных сторонах и общей высотой имеют площади в том же отношении. Меньшая часть равна 20, большая равна 20 × 6 : 4 = 30. Вместе 50 квадратных единиц.');
+bridge('time period cal',0,'В11','Совместная работа и время','Как и в движении, нужно связать время с тем, сколько удаётся сделать за час. В задании сравнивались два порядка работы и минуты переводились в часы.');
 bridge('radX',0,'А6','Уравнение окружности','В формуле окружности нужно узнать положение центра и квадрат радиуса. Знание радиуса помогает прочитать эту запись.');
 bridge('solidX',0,'А18','Пространственная геометрия','В задаче нужно представить правильную треугольную призму и точки на её рёбрах.');
 bridge('findX eq square quadratic',0,'А10','Параметр квадратного уравнения','Неизвестной может быть даже часть записи уравнения. Подстановка помогает проверить, подходят ли найденные значения.');
@@ -1356,6 +1358,13 @@ bridge('chem atoms',5,'А2','Электронные уровни','Число п
 bridge('mass measurement mixture',5,'А8','Массовая доля','Без одинаковых единиц массы доля получится неверной. В задаче работали с составом природного минерала.');
 bridge('bond',5,'А4','Химическая связь','Требовалось различать полярные и неполярные связи.');
 bridge('read bars total',0,'А1','Чтение шкалы','Здесь дана координатная прямая. На диаграмме нужен тот же начальный навык. Сначала установи цену деления.');
+bridge('speed motionPhys away gapX meet catchX motion',0,'А9','Скорость по графику','Сравнивались два судна с одинаковой собственной скоростью. Одно двигалось по течению, другое против него.','Найди пройденные расстояния за равное время и раздели каждое на время. Разность скоростей равна удвоенной скорости течения. Раздели разность на два.');
+bridge('radX circle',0,'А8','Две касательные к окружности','По углу между радиусом и хордой нужно найти угол между касательными.','В треугольнике из двух радиусов и хорды углы при основании равны 33°. Значит, центральный угол равен 180° − 66° = 114°. Два радиуса перпендикулярны касательным. Угол между ними равен 360° − 90° − 90° − 114° = 66°.');
+bridge('algebra quadratic',0,'А10','Корни и коэффициенты','В квадратном уравнении с суммой корней 3 нужно найти свободный член, если сумма квадратов корней равна 25.','По теореме Виета произведение корней равно свободному члену q. Квадрат суммы равен сумме квадратов плюс удвоенное произведение. Получается 9 = 25 + 2q, откуда q = −8.');
+bridge('geomratio',0,'А11','Геометрическая прогрессия','Нужно восстановить второй член по сумме первых четырёх и известному знаменателю.','Запиши члены как a, 2a, 4a, 8a. Сумма 15a равна 60, значит, a = 4, а второй член равен 8.');
+bridge('divisor rem r1 r2 r10 d1 d2 d10 z1 z2',0,'А15','Делители и кратные','Чтобы наименьшее общее кратное числа и 63 равнялось 63, число должно быть делителем 63.','Разложи 63 на простые множители. Это 3² × 7. Перебери делители и сложи их. Получится 1 + 3 + 7 + 9 + 21 + 63 = 104.');
+bridge('pyth',0,'А16','Сечение сферы','Из радиуса сечения и расстояния до центра нужно восстановить радиус сферы и найти площадь.','Нарисуй прямоугольный треугольник с катетами 2 и 4. Квадрат радиуса сферы равен 2² + 4² = 20. Площадь сферы 4πR² = 80π.');
+bridge('cubeSpace',0,'В8','Боковая поверхность пирамиды','В основании прямоугольный треугольник с углом 30°. Потребуется найти его площадь и учесть общий угол наклона боковых граней.');
 const refTitles=['ЦТ 2019 · математика · вариант 1','ЦТ 2020 · беларуская мова · варыянт 1','Сборник ЦЭ и ЦТ 2026 · русский язык · вариант 1','Сборник ЦЭ и ЦТ 2026 · английский язык · вариант 1','ЦТ 2012 · биология · первый тест','ЦТ 2020 · химия · первый тест'];
 function showBridge(a,k){
  const code=skillCode(a),b=refBank[k]||(['be','en','lit','bl','bio','chem'].includes(code)?refBank[code]:null),lit=bel(a);
@@ -1393,7 +1402,7 @@ function updateLife(){
 document.addEventListener('input',e=>{if(e.target.id?.startsWith('lab'))updateLife()});
 function showLife(i,k){
  const l=tasks[s][i],list=l.keys.map((v,j)=>act('learn'+i+'_'+j,rules[v].title,'miniSkill'+(v===(k||l.keys[0])?' sel':''))).join('');
- modal(be()?'Навошта гэта ведаць?':'Зачем это знать?',(l.keys.length>1?'<div class="chips">'+list+'</div>':'')+realWorld(l,k)+primary('close',tr('Понятно','Зразумела')));
+ modal(be()?'Навошта гэта ведаць?':'Зачем это знать?',(l.keys.length>1?'<div class="chips">'+list+'</div>':'')+realWorld(l,k)+(t<0?primary('start'+i,tr('Начать урок','Пачаць урок'),'play')+' ':'')+act('close',tr('Понятно','Зразумела'),'plain'));
  pop.scrollTop=0;updateLife()
 }
 
@@ -1563,7 +1572,7 @@ calcSkill('weightPct','Массовая доля','Прочти, что знач
 calcSkill('scaleMap','Расстояния на карте','Проверь дистанцию туристического маршрута.','Переведи сантиметры на местности в километры. В километре 100 000 см.',(adv,i,r)=>{let m=r(1,25),n=r(2,16),c=adv?r(1,10):0;return ['В 1 см '+m+' км. Первый участок '+n+' см'+(adv?', второй '+c+' см.':'.'),m*(n+c),'Умножаем '+(n+c)+' см на '+m+' км за каждый сантиметр.','км','Какова длина пути?']});
 calcSkill('force','Сила и ускорение','Оцени, как изменится разгон нагруженной тележки.','Равнодействующая равна произведению массы на ускорение.',(adv,i,r)=>{let m=r(2,32),a=r(2,14),b=adv?r(2,20):0;return ['Тележка '+m+' кг. Ускорение '+a+' м/с².'+(adv?' Тормозящая сила '+b+' Н направлена против тяги.':' Сопротивления нет.'),m*a+b,'Тяга минус сопротивление равна '+m+' × '+a+' Н.','Н','Найди силу тяги по горизонтали.']});
 calcSkill('cubeSpace','Сечения и площади','Найди расход плёнки для упаковки коробки.','У прямоугольного параллелепипеда три пары равных граней.',(adv,i,r)=>{let a=r(2,24),b=r(3,20),c=r(3,18);return ['Коробка '+a+' × '+b+' × '+c+' см.'+(adv?' Верхней грани '+a+' × '+b+' нет.':''),2*c*(a+b)+(adv?1:2)*a*b,'Площадь боковых стенок '+2*c*(a+b)+' см². '+(adv?'Добавь дно.':'Добавь верх и дно.'),'см²','Найди площадь поверхности коробки.']});
-for(const [k,list] of Object.entries({small:'ten twenty hundred thousand table',cmp:'decimal',area:'pyth',part:'ratio',linear:'signed',progression:'geomratio',solidX:'volume cubeSpace',mass:'weightPct',pos:'bmorph',comma:'bsyntax bcomplex',prefix:'bsp',rtext:'style',rsyn:'complex syntax',rend:'rootRu',animals:'eco'}))for(const key of list.split(' '))refBank[key]={...refBank[k],related:true};
+for(const [k,list] of Object.entries({small:'ten twenty hundred thousand table',cmp:'decimal',part:'ratio',linear:'signed',solidX:'volume',mass:'weightPct',pos:'bmorph',comma:'bsyntax bcomplex',prefix:'bsp',rtext:'style',rsyn:'complex syntax',rend:'rootRu',animals:'eco'}))for(const key of list.split(' '))refBank[key]={...refBank[k],related:true};
 
 
 const originalFour={names,aims,courses,tasks,missions};
@@ -1691,6 +1700,24 @@ function nextTip(e,z){
  if(z.idx===9)return tr('Последний вопрос. Прочти условие ещё раз и проверь свой ответ.','Апошняе пытанне. Прачытай умову яшчэ раз і правер адказ.');
  return (be()?['Калі цяжка, папрасі падказку.','Які адказ можна адразу выключыць?','Паспрабуй растлумачыць свой выбар услых.']:grade>=9?['Какая часть условия ограничивает ответ?','Проверь выбор обратным рассуждением.','Попробуй решить до просмотра вариантов.']:['Если хочешь, подскажу первый шаг.','Какой ответ можно сразу отбросить?','Попробуй объяснить мне свой выбор вслух.'])[z.idx%3]
 }
+let questA=0,questI=0,questSpin=0;
+function chooseQuest(spin=0){
+ const dt=new Date(),n=dt.getUTCFullYear()*400+dt.getUTCMonth()*31+dt.getUTCDate();
+ const list=courses.flatMap((items,a)=>items.map((l,i)=>({a,i,l})));
+ const {a,i,l}=list[(n*37+spin*53)%list.length];questA=a;questI=i;
+ return {l,k:l.keys[0],n}
+}
+function foxQuest(){
+ const {l}=chooseQuest();
+ return '<div class="quest">'+fox()+'<div><b>Хвостик предлагает</b><span>'+txt(l.title)+'</span></div>'+act('daily','Решить','miniSkill')+act('surprise','Удиви меня','miniSkill')+'</div>'
+}
+function surprise(){
+ const {l,k,n}=chooseQuest(++questSpin);
+ const {use,list}=keyInfo(questA,k);
+ const fact=list[(n+questSpin)%list.length];
+ modal('Открытие Хвостика',says(txt(fact),'happy','','А ты знаешь?')+'<div class="discovery"><b>'+txt(l.title)+'</b><p>'+txt(use)+'</p></div><div class="chips">'+primary('tryQuest','К заданию','play')+act('surprise','Ещё один факт','plain')+'</div>')
+}
+
 
 const foxGear=[
  '<path fill="#f95c54" d="M6 12Q-2 6 6 2l7 6 7-3q5 6-1 10l-7-4Z"/><circle cx="12" cy="9" r="3" fill="#ffcf38"/>',
@@ -1750,9 +1777,9 @@ function coachCard(e,z){
 }
 function hint(){
  const z=rec(),e=current(z),node=document.getElementById('foxSay');
- if(!node||!e||tasks[s][t].control&&z.stage==='test'||z.answer!==null)return;
+ if(!node||node.dataset.hint||!e||tasks[s][t].control&&z.stage==='test'||z.answer!==null)return;
  node.innerHTML=hintFor(e)+(e.opts.length>2?act('less',tr('Убрать один неверный ответ','Прыбраць адзін памылковы адказ'),'coachlink'):'');
- node.setAttribute('aria-live','polite');node.closest('.coach').classList.add('think')
+ node.dataset.hint='yes';node.setAttribute('aria-live','polite');node.closest('.coach').classList.add('think')
 }
 function fewer(){
  const z=rec(),e=current(z);if(!e||z.answer!==null||tasks[s][t].control&&z.stage==='test')return;
@@ -1768,9 +1795,10 @@ function factCard(e,ok=true){
 }
 
 const server=typeof window!=='undefined'&&window.HVOSTIK_SERVER===true;
-function readLocal(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}
-function keep(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{saved=false}}
-let saved=true,roster=readLocal('hv.names',[{id:'first',name:'Лисёнок'}]),who=readLocal('hv.uid','first');
+const guestMode=window.location?.search==='?demo=1',guestProgress={};
+function readLocal(k,f){if(guestMode)return guestProgress[k]??f;try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}
+function keep(k,v){if(guestMode){guestProgress[k]=v;return}try{localStorage.setItem(k,JSON.stringify(v))}catch{saved=false}}
+let saved=true,roster=readLocal('hv.names',[{id:'first',name:guestMode?'Гость':'Лисёнок'}]),who=readLocal('hv.uid','first');
 if(!roster.find(p=>p.id===who))who='first';
 const lastGrade=()=>window.location?.pathname?.includes('4klass-v2')?4:Number(readLocal('hv.g.'+who,4));
 const storeKey=(g=grade,p=who)=>g===4&&p==='first'?'znayka-four-portal-v2':'hv.student.'+p+'.'+g;
@@ -1823,8 +1851,9 @@ async function connect(reg=false,reload=false){
  }catch{status.textContent='Не удалось войти. Проверь код и подключение.'}
 }
 function profile(){
+ if(guestMode)return modal('Пробное занятие','<p>Ты в гостевом режиме. Твои результаты не записываются в профиль.</p><a class="ext" href="./">К профилям</a>');
  const auth=userSession?'<h3>'+txt(alias())+'</h3><p id="syncMsg">'+txt(serverState)+'</p>'+(conflict?act('refresh','Загрузить версию с сервера и отменить локальные изменения','plain'):act('sync','Сохранить ещё раз','plain'))+act('logout','Выйти','plain'):server?'<p>Введи личный код для входа или приглашение от взрослого для создания нового профиля. Код не сохраняется в браузере.</p><input type="password" id="secret" autocomplete="off" aria-label="Код"><div class="chips">'+primary('signin','Войти')+act('join','Создать по приглашению','plain')+'</div><p id="syncMsg" role="status"></p>':'';
- modal('Профиль ученика',auth+(userSession?'':'<p>На этом устройстве у каждого свой прогресс. Выбери псевдоним без фамилии и школы.</p><div class="chips">'+roster.map((p,i)=>act('person'+i,txt(p.name),'miniSkill'+(p.id===who?' sel':''))).join('')+'</div><div class="joiner"><input id="newName" maxlength="22" placeholder="Псевдоним" aria-label="Псевдоним">'+primary('create','Добавить')+'</div><p id="profileWarn" role="status"></p>'))
+ modal('Профиль ученика',auth+(userSession?'':'<p>На этом устройстве у каждого свой прогресс. Выбери псевдоним без фамилии и школы.</p><div class="chips">'+roster.map((p,i)=>act('person'+i,txt(p.name),'miniSkill'+(p.id===who?' sel':''))).join('')+'</div><div class="joiner"><input id="newName" maxlength="22" placeholder="Псевдоним" aria-label="Псевдоним">'+primary('create','Добавить')+'</div><p id="profileWarn" role="status"></p><a class="ext" href="?demo=1#g4/test/1/10">Попробовать без записи в профиль</a>'))
 }
 function addPerson(){
  const name=document.getElementById('newName').value.trim();
@@ -1878,7 +1907,7 @@ function home(){
  const [a,i]=latest?latest[0].replace('*','').split('_').map(Number):[0,0];
  const hero='<section class="hero '+(grade===4?'':'newHero')+'"><div><h1>'+(latest?'Продолжим?':grade<=4?'Что будем учить?':grade<9?'Что разберём?':'Готовимся вместе')+'</h1><p>'+(latest?txt(names[a])+' · '+txt(tasks[a][i].title):grade+' класс · Беларусь · 2026/2027')+'</p>'+primary(latest?'resume'+latest[0]:grade>=9?'exam':'browse',latest?'Продолжить':grade>=9?'Разборы ЦТ и ЦЭ':'Выбрать предмет','play')+'</div>'+(grade===4?'':'<span class="foxHero">'+fox(grade,'happy')+'</span>')+'</section>';
  const paths='<div class="quick">'+act('areaLab','<b>м²</b> Пол и плитка','quickLink')+act('saleLab','<b>%</b> Скидки','quickLink')+act('exam',icon('book')+'ЦТ и ЦЭ','quickLink')+act('rating',icon('cup')+'Рейтинг','quickLink')+'</div>';
- show(gradeStrip()+hero+paths+tabs('home')+'<div class="grid courses" id="courses">'+cards+'</div><footer>'+wordLessons(courses.flat().length)+' · '+(names.length*4)+' тестов за четверти · '+names.length+' итоговых работ<br>'+(grade===4?'Для занятий дома. Распределение по четвертям примерное.':'Тематическая подборка. Часть школьной программы пока не охвачена.')+'</footer>'+(saved?'':'<p class="notice">Браузер не смог сохранить прогресс.</p>'))
+ show(gradeStrip()+hero+paths+foxQuest()+tabs('home')+'<div class="grid courses" id="courses">'+cards+'</div><footer>'+wordLessons(courses.flat().length)+' · '+(names.length*4)+' тестов за четверти · '+names.length+' итоговых работ<br>'+(grade===4?'Для занятий дома. Распределение по четвертям примерное.':'Тематическая подборка. Часть школьной программы пока не охвачена.')+'</footer>'+(saved?'':'<p class="notice">Браузер не смог сохранить прогресс.</p>'))
 }
 function validRecord(k){let [a,i]=k.replace('*','').split('_');return !!tasks[a]?.[i]}
 function levelSwitch(){
@@ -1937,7 +1966,9 @@ function reviewWork(z){
 }
 function extraActions(cmd,i){
  if(profileAction(cmd,i))return true;
- if(cmd==='choose')chooseGrade();
+ if(cmd==='surprise')surprise();
+ else if(cmd==='tryQuest'||cmd==='daily'){if(cmd==='daily')chooseQuest();pop.close();hard=false;s=questA;start(questI)}
+ else if(cmd==='choose')chooseGrade();
  else if(cmd.startsWith('grade'))changeGrade(i);
  else if(cmd==='areaLab')startLab('area');
  else if(cmd==='saleLab')startLab('percent');
@@ -2045,7 +2076,7 @@ function playerFrame(content,z){
  let marker='';
  if(z.stage!=='finish'&&z.stage!=='review'){
   const n=practice?5:10;
-  marker='<div class="stepinfo"><span>'+tr('Вопрос ','Пытанне ')+(index+1)+tr(' из ',' з ')+n+'</span><small>'+tr('Вариант ','Варыянт ')+z.attempt+'</small></div><div class="steps">'+range(n).map(i=>'<span class="'+(i<index||i===index&&z.answer!==null?(l.control&&!practice?'neutral':(z.results||[])[i]===false?'bad':'ok'):i===index?'here':'')+'"></span>').join('')+'</div>'
+  marker='<div class="stepinfo"><span>'+tr('Вопрос ','Пытанне ')+(index+1)+tr(' из ',' з ')+n+'</span><small>'+tr('Вариант ','Варыянт ')+z.attempt+(guestMode?' · Без записи':'')+'</small></div><div class="steps">'+range(n).map(i=>'<span class="'+(i<index||i===index&&z.answer!==null?(l.control&&!practice?'neutral':(z.results||[])[i]===false?'bad':'ok'):i===index?'here':'')+'"></span>').join('')+'</div>'
  }
  show('<div class="player">'+navline+'<section class="panel"><div class="panelhead">'+badge(s)+'<div><h1>'+sub+'</h1>'+(practice?'<span class="mode">'+tr('5 заданий для закрепления','5 заданняў для замацавання')+'</span>':'')+'</div></div>'+marker+content+(practice||z.stage==='review'?'':workNote())+'</section></div>',be()?'be':'ru')
 }
@@ -2088,7 +2119,7 @@ function verify(){
  z.updated=Date.now();if(z.idx===0)z.results=[];z.results[z.idx]=ok;
  if(z.stage==='test'){if(tasks[s][t].control)return submitWork(z,e,ok);
   if(!ok){z.stage='review';z.misses[e.k]=(z.misses[e.k]||0)+1}
-  else{z.correct++;if(z.idx===9){z.lastTip=e.discovery;z.stage='finish';z.done=true;z.best=10;z.prev=[...z.main,...z.drill].map(x=>x.id);z.main=[];z.drill=[];z.history=[]}}
+  else{z.correct++;if(z.idx===9){z.lastTip=e.discovery||tipFor(e,s,9);z.stage='finish';z.done=true;z.best=10;z.prev=[...z.main,...z.drill].map(x=>x.id);z.main=[];z.drill=[];z.history=[]}}
  }else{
   if(ok)z.drillScore++;z.practiceCount++;
   if(z.idx===4)z.drills++;
