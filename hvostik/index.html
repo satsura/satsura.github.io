@@ -272,7 +272,8 @@ dialog:has(.lesson-card){width:min(680px,94vw)}.lesson-card,.bridge,.paperitem,.
 
 /* The fourth-year picture is untouched. The other years use its painted meadow. */
 .paintedFox{display:inline-block;flex:none;background-repeat:no-repeat;vertical-align:middle;pointer-events:none}
-.logo .paintedFox{display:block;width:49px;height:auto;margin-right:-2px}
+.logo .paintedFox{display:block;width:49px;height:auto;margin-right:-2px;border-radius:50%;background-color:#e0f4ff}
+.quest .paintedFox{border-radius:50%;background-color:#ffe7c3}
 .logo{align-items:center}
 .hero{min-height:clamp(242px,26vw,316px);margin:20px 0 14px}
 .hero>div{max-width:53%;min-width:0;overflow-wrap:anywhere}
@@ -303,6 +304,8 @@ dialog:has(.foxClasses){width:min(660px,94vw)}
 }
 @media(max-width:850px){.hero{min-height:214px}.hero>div{max-width:53%}.hero h1{font-size:clamp(1.6rem,4vw,2rem)}}
 @media(max-width:650px){
+ .scenery{background:linear-gradient(90deg,#ccf2ff,#bceaff)}
+ .hill{width:min(max(100cqw,300cqh),144cqw);left:77%;top:100%;transform:translate(-77%,-100%);mask-image:linear-gradient(transparent,#000 10%);-webkit-mask-image:linear-gradient(transparent,#000 10%)}
  .hero{min-height:191px;margin:14px 0}.hero>div{max-width:55%}
  .hero h1{font-size:clamp(1.25rem,5.6vw,1.8rem)}.hero p{font-size:.89rem}
  .hero .primary{white-space:normal;max-width:100%}
@@ -2013,7 +2016,7 @@ function home(){
  const [a,i]=latest?latest[0].replace('*','').split('_').map(Number):[0,0];
  const hero='<section class="hero">'+paintedScene()+'<div><h1>'+(latest?'Продолжим?':grade<=4?'Что будем учить?':grade<9?'Что разберём?':'Готовимся вместе')+'</h1><p>'+(latest?txt(names[a])+' · '+txt(tasks[a][i].title):grade+' класс · Беларусь · 2026/2027')+'</p>'+primary(latest?'resume'+latest[0]:grade>=9?'exam':'browse',latest?'Продолжить':grade>=9?'Разборы ЦТ и ЦЭ':'Выбрать предмет','play')+'</div></section>';
  const paths='<div class="quick">'+act('areaLab','<b>м²</b> Пол и плитка','quickLink')+act('saleLab','<b>%</b> Скидки','quickLink')+act('exam',icon('book')+'ЦТ и ЦЭ','quickLink')+act('rating',icon('cup')+'Рейтинг','quickLink')+'</div>';
- show(gradeStrip()+hero+paths+foxQuest()+tabs('home')+'<div class="grid courses" id="courses">'+cards+'</div><footer>'+wordLessons(courses.flat().length)+' · '+(names.length*4)+' тестов за четверти · '+names.length+' итоговых работ<br>'+(grade===4?'Для занятий дома. Распределение по четвертям примерное.':'Тематическая подборка. Часть школьной программы пока не охвачена.')+'</footer>'+(saved?'':'<p class="notice">Браузер не смог сохранить прогресс.</p>'))
+ show(gradeStrip()+hero+paths+foxQuest()+tabs('home')+'<div class="grid courses" id="courses">'+cards+'</div><footer>'+wordLessons(courses.flat().length)+' · '+u(names.length*4,['тест','теста','тестов'])+' за четверти · '+u(names.length,['итоговая работа','итоговые работы','итоговых работ'])+'<br>'+(grade===4?'Для занятий дома. Распределение по четвертям примерное.':'Тематическая подборка. Часть школьной программы пока не охвачена.')+'</footer>'+(saved?'':'<p class="notice">Браузер не смог сохранить прогресс.</p>'))
 }
 function validRecord(k){let [a,i]=k.replace('*','').split('_');return !!tasks[a]?.[i]}
 function levelSwitch(){
