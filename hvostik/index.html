@@ -2148,11 +2148,20 @@ const tails=[[112,186],[455,183],[801,188],[1139,198],[89,552],[441,545],
 const paws=[[108,173],[455,171],[823,168],[1164,165],[110,513],[457,514],
  [814,511],[1173,510],[99,875],[456,878],[806,873],[1164,873]];
 const percentOf=(n,d)=>(100*n/d).toFixed(3)+'%';
-function joints(rect,ax,ay,side){
+function joints(rect,ax,ay,side,g){
  const [x,y,w,h]=rect;
  const p=(a,b)=>percentOf(ax+a-x,w)+' '+percentOf(ay+b-y,h);
  // Overlap the moving joint under the stationary fur at the wrist / tail root.
- if(side==='paw')return '--pivot:'+p(14,29)+';--limb:polygon('+[p(-39,-33),p(26,-34),p(32,-16),p(30,14),p(36,42),p(-12,33),p(-39,14)].join()+');--body:polygon(0 0,100% 0,100% 100%,0 100%,0 '+percentOf(ay+24-y,h)+','+[p(-12,24),p(24,28),p(23,-16),p(14,-33),p(-39,-33)].join()+',0 '+percentOf(ay-33-y,h)+')';
+ if(side==='paw'){
+  // The older fox holds his paw away from his face. Cut around the thumb
+  // so a second fingertip cannot show on the stationary layer as he waves.
+  const outline=g>=9
+   ?[p(13,-34),p(18,-22),p(33,-15),p(34,-5),p(32,9),p(34,18),p(37,24)]
+   :[p(9,-34),p(15,-20),p(26,-10),p(28,2),p(29,12),p(31,23)];
+  const arm=[p(-39,-34),...outline,p(37,40),p(-12,33),p(-39,14)];
+  const fixed=[p(-12,24),...outline.reverse(),p(-39,-34)];
+  return '--pivot:'+p(14,29)+';--limb:polygon('+arm.join()+');--body:polygon(0 0,100% 0,100% 100%,0 100%,0 '+percentOf(ay+24-y,h)+','+fixed.join()+',0 '+percentOf(ay-34-y,h)+')'
+ }
  const limit=Math.min(26,x+w-ax);
  return '--pivot:'+p(-16,83)+';--limb:polygon(0 0,'+p(limit,-12)+','+p(limit,19)+','+p(11,49)+','+p(8,79)+','+p(-12,103)+',0 '+percentOf(ay+103-y,h)+');--body:polygon('+p(limit-3,-14)+','+p(limit-3,14)+','+p(6,45)+','+p(1,79)+',0 '+percentOf(ay+82-y,h)+',0 100%,100% 100%,100% 0,'+percentOf(ax+limit-3-x,w)+' 0)'
 }
@@ -2163,7 +2172,7 @@ function spriteLayer(g,pose){
  const sizing='width:'+percentOf(w*base[3],h*base[2])+';background-size:'+percentOf(1448,w)+' '+percentOf(1086,h)+';background-position:'+percentOf(x,1448-w)+' '+percentOf(y,1086-h)+';';
  let parts='',joint='';
  if(neutral||pose==='wave'){
-  joint=joints(rect,...(neutral?tails:paws)[g-1],neutral?'tail':'paw');
+  joint=joints(rect,...(neutral?tails:paws)[g-1],neutral?'tail':'paw',g);
   const texture=neutral?' paintedFox':'';
   parts='<i class="fur'+texture+'"></i><i class="limb'+texture+'"></i>';
   if(neutral)parts+=foxEyes[g-1].map(([a,b,r,d])=>'<i class="eyelid" style="left:'+percentOf(a-r-x,w)+';top:'+percentOf(b-d-y,h)+';width:'+percentOf(2*r,w)+';height:'+percentOf(2*d,h)+'"></i>').join('')
